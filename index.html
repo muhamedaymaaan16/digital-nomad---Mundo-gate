@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MUNDO GATE | إقامة الرحّال الرقمي في إسبانيا — دليل تنفيذي لكبار رجال الأعمال</title>
+
+  <!-- Google Fonts: Cairo (Arabic) & Saira (English/Numbers/Acronyms) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Saira:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Brand Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0b1f3a',        // 30% Brand Primary Dark
+            orange: '#fe7d02',      // 20% Brand Accent Orange
+            sky: '#0190e7',         // 10% Brand Sky Blue
+            primaryblue: '#0162bb', // Supporting Blue
+            bglight: '#f3f5f8',     // 40% Clean Off-White Background
+          },
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+            saira: ['Saira', 'sans-serif'],
+          },
+          boxShadow: {
+            brand: '0 12px 32px -12px rgba(11, 31, 58, 0.14)',
+            orangeGlow: '0 8px 24px -6px rgba(254, 125, 2, 0.4)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #f3f5f8;
+      color: #0b1f3a;
+      overflow-x: hidden;
+    }
+
+    .font-latin {
+      font-family: 'Saira', sans-serif;
+      direction: ltr;
+      display: inline-block;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f3f5f8;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #0b1f3a;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #fe7d02;
+    }
+
+    /* Active Navigation State */
+    .nav-link.active {
+      background-color: #fe7d02;
+      color: #ffffff !important;
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(254, 125, 2, 0.35);
+      transform: translateX(-4px);
+    }
+    .nav-link.active .nav-num {
+      background-color: rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+    }
+
+    section[id] {
+      scroll-margin-top: 92px;
+    }
+  </style>
+</head>
+<body class="bg-bglight text-navy antialiased">
+
+  <!-- Sticky Reading Progress Bar (#0190e7) -->
+  <div class="fixed top-0 left-0 right-0 z-50 h-1.5 bg-navy/10">
+    <div id="readingProgress" class="h-full bg-gradient-to-l from-sky to-primaryblue transition-all duration-150 ease-out" style="width: 0%;"></div>
+  </div>
+
+  <!-- Top Header / Brand Bar (#0b1f3a) -->
+  <header class="sticky top-0 z-40 bg-navy text-white shadow-lg border-b-2 border-orange">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Brand Logo Lockup -->
+      <a href="#top" class="flex items-center gap-3 group shrink-0">
+        <div class="w-10 h-10 rounded-xl bg-white/5 border border-white/15 flex items-center justify-center group-hover:border-orange transition-colors">
+          <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 48V24L24 38L32 24" stroke="#fe7d02" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M26 48V26C26 17.163 32.268 10 40 10C47.732 10 54 17.163 54 26V48" stroke="#0190e7" stroke-width="5.5" stroke-linecap="round"/>
+            <path d="M18 36C28 28 44 26 56 30" stroke="#fe7d02" stroke-width="3.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <div class="font-latin text-lg font-bold tracking-wider">
+            <span class="text-white">MUNDO</span> <span class="text-orange">GATE</span>
+          </div>
+          <p class="text-[11px] text-sky font-semibold">بوابتك للعالم • استشارات إقامة وتنقل دولي <span class="font-latin">VIP</span></p>
+        </div>
+      </a>
+
+      <!-- Header Actions -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a href="#sec-02" class="hidden md:inline-flex items-center gap-1.5 text-xs font-bold bg-white/10 hover:bg-sky text-white px-3.5 py-2 rounded-lg transition-colors">
+          <span>حاسبة الـ <span class="font-latin">SMI</span></span>
+        </a>
+        <a href="#vip-cta" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-bold bg-orange hover:bg-orange/90 text-white px-4 py-2 rounded-lg shadow-orangeGlow transition-all">
+          <span>حجز استشارة <span class="font-latin">VIP</span></span>
+        </a>
+        <button id="mobileMenuBtn" class="lg:hidden inline-flex items-center justify-center p-2 rounded-lg bg-white/10 hover:bg-orange text-white transition-colors" aria-label="افتح القائمة">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Collapsible Navigation Drawer -->
+  <div id="mobileDrawer" class="fixed inset-0 z-50 hidden lg:hidden">
+    <div id="mobileBackdrop" class="fixed inset-0 bg-navy/75 backdrop-blur-sm"></div>
+    <div class="fixed top-0 right-0 bottom-0 w-80 max-w-[85vw] bg-navy text-white shadow-2xl flex flex-col">
+      <div class="p-4 border-b border-white/10 flex items-center justify-between">
+        <div>
+          <h3 class="font-bold text-base text-white">في هذا الدليل</h3>
+          <p class="text-xs text-sky font-latin">In This Guide</p>
+        </div>
+        <button id="closeMobileMenu" class="p-2 rounded-lg bg-white/10 hover:bg-orange text-white">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <nav id="mobileNavList" class="p-3 overflow-y-auto space-y-1.5 flex-1">
+        <!-- Populated dynamically by JS -->
+      </nav>
+    </div>
+  </div>
+
+  <!-- HERO SECTION (#0b1f3a) -->
+  <section id="top" class="relative bg-navy text-white overflow-hidden">
+    <div class="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-sky/20 blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 right-10 w-80 h-80 rounded-full bg-orange/20 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 space-y-5">
+          <div class="inline-flex items-center gap-2 bg-white/10 border border-orange/50 rounded-full px-4 py-1.5 text-xs sm:text-sm font-bold">
+            <span class="w-2.5 h-2.5 rounded-full bg-orange"></span>
+            <span>خدمة استشارية تنفيذية لكبار رجال الأعمال والمستثمرين • إسبانيا <span class="font-latin">2026</span></span>
+          </div>
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+            إقامة الرحّال الرقمي في إسبانيا
+            <span class="block text-orange mt-2 text-xl sm:text-2xl lg:text-3xl font-bold">حرية حركة أوروبية كاملة دون تجميد رأس مال أو نقل مقر شركتك</span>
+          </h1>
+          <p class="text-base sm:text-lg text-white/85 leading-relaxed max-w-3xl">
+            ملف تنفيذي متكامل مُعدّ خصيصاً لأصحاب الشركات والمستثمرين وأصحاب رؤوس الأموال الذين يضعون <strong class="text-white">السرعة، الدقة القانونية، السرية التامة، وانعدام الاحتكاك التشغيلي</strong> قبل أي اعتبار آخر.
+          </p>
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#executive-intro" class="inline-flex items-center gap-2 bg-orange hover:bg-orange/90 text-white font-bold px-6 py-3 rounded-xl shadow-orangeGlow transition-all text-sm sm:text-base">
+              <span>استعرض التقييم التنفيذي</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+            </a>
+            <a href="#vip-cta" class="inline-flex items-center gap-2 bg-white/10 hover:bg-sky text-white border border-white/25 font-bold px-6 py-3 rounded-xl transition-all text-sm sm:text-base">
+              <span>طلب استشارة <span class="font-latin">VIP</span> سرية</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Executive Snapshot Card -->
+        <div class="lg:col-span-4">
+          <div class="bg-white/5 backdrop-blur-md border border-white/15 rounded-2xl p-6 space-y-4">
+            <h2 class="text-xs font-bold text-sky uppercase tracking-wider flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-sky"></span>
+              مؤشرات القرار التنفيذي
+            </h2>
+            <div class="grid grid-cols-2 gap-3">
+              <div class="bg-navy/70 rounded-xl p-3.5 border border-white/10">
+                <div class="text-xs text-white/70">نطاق الحركة</div>
+                <div class="font-latin text-lg font-bold text-orange mt-1">29 دولة شنغن</div>
+              </div>
+              <div class="bg-navy/70 rounded-xl p-3.5 border border-white/10">
+                <div class="text-xs text-white/70">الإصدار الأول (UGE)</div>
+                <div class="font-latin text-lg font-bold text-sky mt-1">3 سنوات</div>
+              </div>
+              <div class="bg-navy/70 rounded-xl p-3.5 border border-white/10">
+                <div class="text-xs text-white/70">دخل الأسرة (4 أفراد)</div>
+                <div class="font-latin text-lg font-bold text-white mt-1">€4,000–4,200</div>
+              </div>
+              <div class="bg-navy/70 rounded-xl p-3.5 border border-white/10">
+                <div class="text-xs text-white/70">قاعدة الإقامة الضريبية</div>
+                <div class="font-latin text-lg font-bold text-orange mt-1">183 يوم</div>
+              </div>
+            </div>
+            <p class="text-[11px] text-white/65 leading-relaxed border-t border-white/10 pt-3">
+              <strong class="text-white">مبدأ Mundo Gate:</strong> لا وعود فارغة، لا رسوم خفية — تنفيذ قانوني ومالي دقيق.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Layout -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+      <!-- Desktop Sticky Sidebar ("في هذا الدليل / In This Guide") -->
+      <aside class="hidden lg:block lg:col-span-4 xl:col-span-3 sticky top-24">
+        <div class="bg-navy text-white rounded-2xl shadow-brand overflow-hidden border border-white/10">
+          <div class="p-4 border-b border-white/10 bg-white/5 flex items-center justify-between">
+            <div>
+              <h2 class="font-extrabold text-base text-white">في هذا الدليل</h2>
+              <p class="text-[11px] text-sky font-latin">In This Guide</p>
+            </div>
+            <span class="text-xs font-latin font-bold bg-orange text-white px-2.5 py-1 rounded-full">13</span>
+          </div>
+          <nav id="desktopNavList" class="p-2.5 space-y-1 max-h-[calc(100vh-200px)] overflow-y-auto">
+            <!-- Populated dynamically by JS -->
+          </nav>
+          <div class="p-3.5 bg-white/5 border-t border-white/10 text-center">
+            <a href="#vip-cta" class="block w-full bg-orange hover:bg-orange/90 text-white text-xs font-bold py-2.5 rounded-lg transition-colors">
+              احجز جلسة التقييم التنفيذي
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Reading Content Column -->
+      <div class="lg:col-span-8 xl:col-span-9 space-y-8 sm:space-y-10">
+
+        <!-- EXECUTIVE INTRO (#executive-intro) -->
+        <section id="executive-intro" class="bg-white rounded-2xl shadow-brand border-2 border-navy/10 overflow-hidden">
+          <div class="bg-navy text-white p-6 sm:p-8 border-b-4 border-orange">
+            <div class="flex items-start gap-4">
+              <span class="shrink-0 w-12 h-12 rounded-xl bg-orange text-white font-latin font-extrabold text-sm flex items-center justify-center shadow-orangeGlow">VIP</span>
+              <div>
+                <p class="text-xs font-latin font-semibold text-sky uppercase tracking-wider">Executive Positioning & Investor Fit</p>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-white mt-1">لمن صُمّمت إقامة الرحّال الرقمي الأوروبية؟ ولماذا تمثل الخيار الاستراتيجي لرجال الأعمال والمستثمرين؟</h2>
+              </div>
+            </div>
+            <p class="text-sm sm:text-base text-white/85 leading-relaxed mt-4">
+              تُعد إقامة الرحّال الرقمي في إسبانيا أداة تنقل قانونية رفيعة المستوى لرجال الأعمال والمستثمرين وأصحاب رؤوس الأموال الذين يحتاجون إلى حرية حركة دولية واسعة، وقاعدة تشغيل أوروبية مستقرة لهم ولأسرهم، دون الاضطرار إلى تجميد رأس مال ضخم أو تفكيك هياكلهم التجارية القائمة.
+            </p>
+          </div>
+
+          <div class="p-6 sm:p-8 space-y-8">
+            <!-- 1. الفئات الأكثر استفادة من رجال الأعمال -->
+            <div>
+              <h3 class="text-lg font-extrabold text-navy mb-4 flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-lg bg-orange text-white font-latin text-sm flex items-center justify-center">1</span>
+                الفئات الأكثر استفادة من رجال الأعمال
+              </h3>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="bg-bglight rounded-xl p-4 border-r-4 border-orange">
+                  <h4 class="font-bold text-navy text-sm sm:text-base mb-1">أصحاب الشركات الناشئة والتقنية (<span class="font-latin text-primaryblue">Tech & SaaS Founders</span>)</h4>
+                  <p class="text-sm text-navy/80 leading-relaxed">من يديرون تطبيقات، منصات إلكترونية، أو برمجيات لا تتطلب وجوداً فعلياً في مقر شركة أو مصنع.</p>
+                </div>
+                <div class="bg-bglight rounded-xl p-4 border-r-4 border-sky">
+                  <h4 class="font-bold text-navy text-sm sm:text-base mb-1">أصحاب الوكالات الرقمية والخدمات الاستشارية</h4>
+                  <p class="text-sm text-navy/80 leading-relaxed">مثل شركات التسويق الرقمي، الترجمة، التصميم، البرمجة، أو الاستشارات الإدارية والتقنية، حيث تتم إدارة العملاء والفريق عن بُعد.</p>
+                </div>
+                <div class="bg-bglight rounded-xl p-4 border-r-4 border-primaryblue">
+                  <h4 class="font-bold text-navy text-sm sm:text-base mb-1">رواد الأعمال في التجارة الإلكترونية (<span class="font-latin text-primaryblue">E-commerce & Dropshipping</span>)</h4>
+                  <p class="text-sm text-navy/80 leading-relaxed">من يديرون متاجر إلكترونية تعتمد على شركات شحن وموردين خارجيين دون الحاجة لإدارة مخازن بأنفسهم.</p>
+                </div>
+                <div class="bg-bglight rounded-xl p-4 border-r-4 border-navy">
+                  <h4 class="font-bold text-navy text-sm sm:text-base mb-1">المستقلون المحترفون (<span class="font-latin text-primaryblue">Solopreneurs</span>)</h4>
+                  <p class="text-sm text-navy/80 leading-relaxed">أصحاب شركات الشخص الواحد (<span class="font-latin">One-Person Companies</span>) الذين يقدمون خدماتهم لشركات أو عملاء خارج الدولة المضيفة.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. أبرز المزايا التي يحصل عليها رجل الأعمال -->
+            <div>
+              <h3 class="text-lg font-extrabold text-navy mb-4 flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-lg bg-orange text-white font-latin text-sm flex items-center justify-center">2</span>
+                أبرز المزايا التي يحصل عليها رجل الأعمال
+              </h3>
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-sm">
+                <div class="bg-white border border-navy/10 rounded-xl p-4 shadow-sm hover:border-sky transition-colors">
+                  <div class="font-bold text-navy mb-1">الإقامة القانونية طويلة الأمد</div>
+                  <p class="text-navy/80 leading-relaxed">مدة تتراوح غالباً بين سنة وسنتين قابلة للتجديد (أو 3 سنوات مباشرة عند التقديم من داخل إسبانيا عبر <span class="font-latin">UGE</span>)، بدلاً من قيود التأشيرات السياحية القصيرة.</p>
+                </div>
+                <div class="bg-white border border-navy/10 rounded-xl p-4 shadow-sm hover:border-sky transition-colors">
+                  <div class="font-bold text-navy mb-1">حرية الحركة والتنقل</div>
+                  <p class="text-navy/80 leading-relaxed">تنقّل حر عبر 29 دولة في منطقة الشنغن ببطاقة الإقامة الأوروبية (<span class="font-latin">TIE</span>) لحضور المؤتمرات ومقابلة الشركاء دون تأشيرات متكررة.</p>
+                </div>
+                <div class="bg-white border border-navy/10 rounded-xl p-4 shadow-sm hover:border-sky transition-colors">
+                  <div class="font-bold text-navy mb-1">توسيع شبكة العلاقات (<span class="font-latin">Networking</span>)</div>
+                  <p class="text-navy/80 leading-relaxed">التواجد المباشر في ملتقيات رواد الأعمال والمستثمرين الدوليين لفتح قنوات شراكة وأسواق جديدة.</p>
+                </div>
+                <div class="bg-white border border-navy/10 rounded-xl p-4 shadow-sm hover:border-sky transition-colors">
+                  <div class="font-bold text-navy mb-1">الحفاظ على كيان الشركة الأم</div>
+                  <p class="text-navy/80 leading-relaxed">لا تشترط الإقامة نقل مقر شركتك أو تأسيس كيان محلي في إسبانيا؛ تستمر في إدارة شركتك الأم وإصدار فواتيرك منها.</p>
+                </div>
+                <div class="bg-white border border-navy/10 rounded-xl p-4 shadow-sm hover:border-sky transition-colors md:col-span-2 lg:col-span-2">
+                  <div class="font-bold text-navy mb-1">مرونة ضريبية محتملة</div>
+                  <p class="text-navy/80 leading-relaxed">إمكانية الاستفادة من أنظمة ضريبية مخفضة لفترة محددة للقادمين الجدد (مثل قانون بيكهام في إسبانيا) عند استيفاء شروط الأهلية والإقامة الضريبية.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. شروط أساسية يجب توفرها للاستفادة -->
+            <div class="bg-sky/5 border border-sky/30 rounded-2xl p-5 sm:p-6">
+              <h3 class="text-lg font-extrabold text-navy mb-4 flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-lg bg-sky text-white font-latin text-sm flex items-center justify-center">3</span>
+                شروط أساسية يجب توفرها للاستفادة
+              </h3>
+              <ul class="space-y-3 text-sm text-navy/90 leading-relaxed">
+                <li class="flex items-start gap-2.5"><span class="w-2.5 h-2.5 rounded-full bg-orange mt-1.5 shrink-0"></span><span><strong>إثبات استقرار العمل:</strong> أن يكون قد مضى على تأسيس شركتك فترة محددة (غالباً من 3 أشهر إلى سنة كاملة كحد أدنى).</span></li>
+                <li class="flex items-start gap-2.5"><span class="w-2.5 h-2.5 rounded-full bg-orange mt-1.5 shrink-0"></span><span><strong>مصدر الدخل الخارجي:</strong> إثبات أن أرباح الشركة وعملاءها يأتون من خارج إسبانيا، مع السماح بنسبة محددة من العملاء المحليين تصل إلى <strong>20%</strong>.</span></li>
+                <li class="flex items-start gap-2.5"><span class="w-2.5 h-2.5 rounded-full bg-orange mt-1.5 shrink-0"></span><span><strong>الحد الأدنى للدخل:</strong> كشوف حسابات بنكية وعقود تثبت دخلاً شهرياً ثابتاً يغطي المتطلب القانوني (يتراوح عادة بين <strong class="font-latin">2,500 – 3,500 EUR</strong> شهرياً كمتوسط أوروبي للمتقدم الفرد).</span></li>
+              </ul>
+            </div>
+
+            <!-- Alignment with Egyptian Business Owners -->
+            <div class="bg-navy text-white rounded-2xl p-6 space-y-5">
+              <div>
+                <span class="text-xs font-bold text-orange uppercase tracking-wider">Strategic Fit for Egyptian Executives</span>
+                <h3 class="text-lg sm:text-xl font-extrabold text-white mt-1">كيف تتطابق إقامة إسبانيا مع أهدافك كرجل أعمال مصري؟</h3>
+                <p class="text-sm text-white/80 mt-2 leading-relaxed">
+                  تحل هذه الإقامة قيود السفر والتأشيرات، وتؤسس قاعدة انطلاق أوروبية مستقرة مع بيئة تعليمية وصحية قوية لأبنائك، دون الحاجة لتجميد رأس مال ضخم أو نقل مقر شركتك من مصر.
+                </p>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+                <div class="bg-white/5 rounded-xl p-4 border border-white/10">
+                  <div class="font-bold text-orange mb-2">1. حرية السفر وحضور الاجتماعات</div>
+                  <p class="text-white/80 leading-relaxed">إلغاء عائق التأشيرات المتكررة بالتنقل الحر داخل 29 دولة شنغن بجواز سفرك المصري وبطاقة <span class="font-latin">TIE</span>، مما يعزز قوة ملفك عند التقديم لتأشيرات بريطانيا وأمريكا وكندا.</p>
+                </div>
+                <div class="bg-white/5 rounded-xl p-4 border border-white/10">
+                  <div class="font-bold text-sky mb-2">2. فتح أسواق جديدة وتوسيع الأعمال</div>
+                  <p class="text-white/80 leading-relaxed">إدارة شركتك وفريقك في مصر عن بُعد واستقبال أرباحك بشكل طبيعي، مع إمكانية التعاقد مع عملاء داخل إسبانيا حتى <strong>20%</strong> من دخلك لاختبار السوق الأوروبي.</p>
+                </div>
+                <div class="bg-white/5 rounded-xl p-4 border border-white/10">
+                  <div class="font-bold text-white mb-2">3. تعليم ورعاية صحية للأسرة</div>
+                  <p class="text-white/80 leading-relaxed">إمكانية التحاق الأبناء بالمدارس الحكومية مجاناً فور تسجيل <span class="font-latin">Empadronamiento</span> أو بمدارس دولية (بريطانية/أمريكية)، مع تأمين صحي خاص شامل بدون نسبة تحمل.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4. جدول مقارنة سريعة -->
+            <div>
+              <h3 class="text-lg font-extrabold text-navy mb-4 flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-lg bg-navy text-white font-latin text-sm flex items-center justify-center">4</span>
+                نقاط عملية ومالية يجب وضعها في الاعتبار (مقارنة سريعة)
+              </h3>
+              <div class="overflow-x-auto rounded-xl border border-navy/15 shadow-sm">
+                <table class="w-full text-sm text-right">
+                  <thead class="bg-navy text-white">
+                    <tr>
+                      <th class="p-4 font-bold w-1/3">البند</th>
+                      <th class="p-4 font-bold">المتطلبات والتفاصيل العملية لوضعك</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-navy/10">
+                    <tr class="bg-white">
+                      <td class="p-4 font-bold text-navy">الدخل المطلوب (مع الأسرة)</td>
+                      <td class="p-4 text-navy/85 leading-relaxed">يُضاف <strong>+75%</strong> من الحد الأدنى للأجور (<span class="font-latin">SMI</span>) للزوجة، و<strong>+25%</strong> لكل طفل، ليصل الإجمالي لأسرة من 4 أفراد إلى حوالي <strong class="font-latin text-orange">4,000 – 4,200 EUR</strong> شهرياً.</td>
+                    </tr>
+                    <tr class="bg-bglight/70">
+                      <td class="p-4 font-bold text-navy">أقدمية الشركة في مصر</td>
+                      <td class="p-4 text-navy/85 leading-relaxed">يجب أن تكون شركتك في مصر قائمة ونشطة منذ <strong>عام كامل على الأقل</strong> (أو 3 أشهر في بعض الاستثناءات) مع تقديم السجل التجاري والبطاقة الضريبية.</td>
+                    </tr>
+                    <tr class="bg-white">
+                      <td class="p-4 font-bold text-navy">الإقامة الضريبية</td>
+                      <td class="p-4 text-navy/85 leading-relaxed">قضاء أكثر من <strong>183 يوماً</strong> في السنة داخل إسبانيا يجعلك مقيماً ضريبياً هناك؛ لذا يتطلب الأمر تخطيطاً مسبقاً مع محاسب لتجنب الازدواج الضريبي والاستفادة من الأنظمة المخفضة.</td>
+                    </tr>
+                    <tr class="bg-bglight/70">
+                      <td class="p-4 font-bold text-navy">مسار الجنسية مستقبلاً</td>
+                      <td class="p-4 text-navy/85 leading-relaxed">تُحتسب سنوات إقامة الرحّال الرقمي ضمن المدة المطلوبة للتقديم على <strong>الإقامة الدائمة (5 سنوات)</strong> ثم <strong>الجنسية الإسبانية (10 سنوات)</strong> بشرط الالتزام بمدد التواجد الفعلية.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 01 -->
+        <section id="sec-01" class="bg-white rounded-2xl shadow-brand border border-navy/5 overflow-hidden">
+          <div class="p-6 sm:p-8">
+            <div class="flex items-start gap-4 mb-5">
+              <span class="shrink-0 w-12 h-12 rounded-xl bg-orange text-white font-latin font-extrabold text-xl flex items-center justify-center shadow-orangeGlow">01</span>
+              <div>
+                <p class="text-xs font-latin font-semibold text-sky uppercase tracking-wider">Five-Minute Executive Fit Screen</p>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-navy mt-0.5">مسار إقامة الرحّال الرقمي في إسبانيا: تقييم الأهلية التنفيذي في 5 دقائق</h2>
+              </div>
+            </div>
+            <p class="text-navy/85 leading-relaxed mb-6">
+              يركز التقييم الأولي على التحقق من ثلاثة محاور حاسمة قبل الشروع في أي إجراءات قنصلية أو توثيقية: طبيعة العلاقة التعاقدية أو الملكية، مصدر الإيرادات الخارجي، ومؤهل الخبرة أو الشهادة الأكاديمية.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+              <div class="bg-bglight rounded-xl p-5 border-r-4 border-sky">
+                <h3 class="font-bold text-navy mb-2">التصنيف المهني والتعاقدي</h3>
+                <ul class="space-y-2 text-sm text-navy/85 leading-relaxed">
+                  <li>• <strong>قيادي / موظف عن بُعد (<span class="font-latin">Remote Executive</span>):</strong> عقد قائم مع شركة خارج إسبانيا لمدة لا تقل عن 3 أشهر، وأقدمية الشركة سنة كاملة على الأقل، وموافقة كتابية صريحة على العمل عن بُعد.</li>
+                  <li>• <strong>صاحب شركة / مستقل (<span class="font-latin">Founder / Freelancer</span>):</strong> إيرادات خارجية بنسبة لا تقل عن 80%، مع سقف <strong>20%</strong> للتعاقدات المحلية داخل إسبانيا.</li>
+                </ul>
+              </div>
+              <div class="bg-bglight rounded-xl p-5 border-r-4 border-orange">
+                <h3 class="font-bold text-navy mb-2">التأهيل الأكاديمي أو الخبرة</h3>
+                <p class="text-sm text-navy/85 leading-relaxed">
+                  إثبات درجة جامعية معتمدة في تخصص مرتبط بالنشاط، أو توثيق <strong>3 سنوات خبرة مهنية فعلية على الأقل</strong> عبر شهادات خبرة وعقود وسجلات ضريبية.
+                </p>
+              </div>
+            </div>
+            <div class="bg-navy text-white rounded-xl p-5 grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+              <div class="bg-white/5 rounded-lg p-4 border border-white/10">
+                <div class="font-bold text-sky mb-1">المسار القنصلي (من مصر)</div>
+                <p class="text-white/80 leading-relaxed">إصدار تأشيرة مبدئية لمدة <strong>سنة واحدة</strong> عبر القنصلية الإسبانية، قابلة للتحويل لاحقاً إلى تصريح إقامة طويل الأمد من داخل إسبانيا.</p>
+              </div>
+              <div class="bg-white/5 rounded-lg p-4 border border-white/10">
+                <div class="font-bold text-orange mb-1">مسار <span class="font-latin">UGE-CE</span> (من داخل إسبانيا)</div>
+                <p class="text-white/80 leading-relaxed">متاح لحاملي تأشيرة الشنغن المتواجدين قانونياً في إسبانيا: يمنح تصريح إقامة لمدة <strong>3 سنوات مباشرة</strong> بمدة بتّ نظامية قدرها 20 يوم عمل.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 02: SMI & INTERACTIVE CALCULATOR -->
+        <section id="sec-02" class="bg-white rounded-2xl shadow-brand border border-navy/5 overflow-hidden">
+          <div class="p-6 sm:p-8">
+            <div class="flex items-start gap-4 mb-5">
+              <span class="shrink-0 w-12 h-12 rounded-xl bg-orange text-white font-latin font-extrabold text-xl flex items-center justify-center shadow-orangeGlow">02</span>
+              <div>
+                <p class="text-xs font-latin font-semibold text-sky uppercase tracking-wider">Household Income Engineering</p>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-navy mt-0.5">هندسة دخل الأسرة وحاسبة الـ <span class="font-latin">SMI</span> التفاعلية</h2>
+              </div>
+            </div>
+
+            <div class="bg-sky/10 border border-sky/30 rounded-xl p-5 mb-6">
+              <h3 class="font-bold text-navy text-base mb-1">المرجع المالي: الحد الأدنى للأجور في إسبانيا (<span class="font-latin">SMI</span>)</h3>
+              <p class="text-sm text-navy/85 leading-relaxed">
+                يُعتمد معيار <strong class="font-latin text-primaryblue">SMI</strong> (<span class="font-latin">Salario Mínimo Interprofesional</span>) كقاعدة لحساب الكفاءة المالية. عند احتساب <strong class="font-latin">€1,184 × 14</strong> دفعة سنوية وتقسيمها على 12 شهراً، يصبح الأساس الشهري حوالي <strong class="font-latin text-orange">€1,381</strong> شهرياً.
+              </p>
+              <p class="text-xs text-primaryblue font-semibold mt-2">
+                تنبيه تنظيمي: تخضع قيمة الـ SMI للمراجعة الرسمية السنوية من الحكومة الإسبانية؛ يُرجى التحقق من أحدث مرسوم حكومي قبل تقديم الملف.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3 mb-6 text-center">
+              <div class="bg-bglight rounded-xl p-3.5 border border-navy/10">
+                <div class="font-latin text-2xl font-extrabold text-navy">200%</div>
+                <div class="text-xs sm:text-sm font-bold text-navy/80 mt-1">المتقدم الرئيسي</div>
+              </div>
+              <div class="bg-bglight rounded-xl p-3.5 border border-orange/30">
+                <div class="font-latin text-2xl font-extrabold text-orange">+75%</div>
+                <div class="text-xs sm:text-sm font-bold text-navy/80 mt-1">أول مرافق (الزوج/الزوجة)</div>
+              </div>
+              <div class="bg-bglight rounded-xl p-3.5 border border-sky/30">
+                <div class="font-latin text-2xl font-extrabold text-sky">+25%</div>
+                <div class="text-xs sm:text-sm font-bold text-navy/80 mt-1">لكل مرافق إضافي (أطفال)</div>
+              </div>
+            </div>
+
+            <!-- Interactive SMI Calculator -->
+            <div class="bg-navy text-white rounded-2xl p-5 sm:p-6 shadow-brand border border-white/10">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-5 pb-3 border-b border-white/10">
+                <h3 class="font-extrabold text-lg text-white flex items-center gap-2">
+                  <span class="w-3 h-3 rounded-full bg-orange"></span>
+                  حاسبة الكفاءة المالية للأسرة
+                </h3>
+                <span class="text-xs font-latin bg-white/10 text-sky px-3 py-1 rounded-full">Live Executive Calculator</span>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="space-y-4">
+                  <div>
+                    <label for="smiInput" class="block text-sm font-bold text-white/90 mb-1.5">
+                      قيمة الـ <span class="font-latin">SMI</span> الشهري (على أساس 12 شهراً) باليورو:
+                    </label>
+                    <div class="flex items-center gap-2">
+                      <input type="number" id="smiInput" value="1381" min="500" max="5000" step="1"
+                        class="w-full font-latin text-lg font-bold bg-white/10 border border-white/25 focus:border-orange focus:outline-none rounded-xl px-4 py-2.5 text-white" />
+                      <span class="text-sm font-bold text-sky shrink-0">EUR</span>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center justify-between bg-white/5 rounded-xl p-3.5 border border-white/10">
+                    <div>
+                      <div class="font-bold text-sm">المتقدم الرئيسي</div>
+                      <div class="text-xs text-white/60 font-latin">200% SMI</div>
+                    </div>
+                    <span class="font-latin font-bold text-orange text-lg" id="mainApplicantAmt">€2,762</span>
+                  </div>
+
+                  <div class="flex items-center justify-between bg-white/5 rounded-xl p-3.5 border border-white/10">
+                    <div>
+                      <div class="font-bold text-sm">الزوج / الزوجة (أول مرافق)</div>
+                      <div class="text-xs text-white/60 font-latin">+75% SMI</div>
+                    </div>
+                    <label class="relative inline-flex items-center cursor-pointer">
+                      <input type="checkbox" id="spouseToggle" class="sr-only peer" checked />
+                      <div class="w-12 h-6 bg-white/20 rounded-full peer peer-checked:bg-orange after:content-[''] after:absolute after:top-0.5 after:right-0.5 after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:-translate-x-6"></div>
+                    </label>
+                  </div>
+
+                  <div class="flex items-center justify-between bg-white/5 rounded-xl p-3.5 border border-white/10">
+                    <div>
+                      <div class="font-bold text-sm">الأبناء / مرافقون إضافيون</div>
+                      <div class="text-xs text-white/60 font-latin">+25% SMI each</div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                      <button id="decChildren" type="button" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-orange font-bold text-lg flex items-center justify-center transition-colors">-</button>
+                      <span id="childrenCount" class="font-latin font-bold text-lg w-6 text-center">2</span>
+                      <button id="incChildren" type="button" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-orange font-bold text-lg flex items-center justify-center transition-colors">+</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-white/5 rounded-xl p-5 border border-white/10 flex flex-col justify-between space-y-5">
+                  <div>
+                    <div class="text-xs text-white/70 mb-1">إجمالي الدخل الشهري المطلوب إثباته</div>
+                    <div class="font-latin text-4xl font-extrabold text-orange" id="totalMonthlyAmt">€4,488</div>
+                    <div class="text-sm text-sky font-semibold mt-1">
+                      الإجمالي السنوي: <span class="font-latin font-bold" id="totalAnnualAmt">€53,859</span>
+                    </div>
+                  </div>
+
+                  <div class="space-y-2.5">
+                    <div class="text-xs font-bold text-white/80">توزيع النسب المالية:</div>
+                    <div class="w-full h-5 rounded-full overflow-hidden flex bg-white/10">
+                      <div id="barMain" class="h-full bg-sky transition-all duration-300" style="width: 62%;"></div>
+                      <div id="barSpouse" class="h-full bg-orange transition-all duration-300" style="width: 23%;"></div>
+                      <div id="barKids" class="h-full bg-white transition-all duration-300" style="width: 15%;"></div>
+                    </div>
+                    <div class="grid grid-cols-3 gap-2 text-[11px] pt-1">
+                      <div class="flex items-center gap-1.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-sky shrink-0"></span>
+                        <span>رئيسي: <strong class="font-latin" id="legendMain">€2,762</strong></span>
+                      </div>
+                      <div class="flex items-center gap-1.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-orange shrink-0"></span>
+                        <span>مرافق 1: <strong class="font-latin" id="legendSpouse">€1,036</strong></span>
+                      </div>
+                      <div class="flex items-center gap-1.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-white shrink-0"></span>
+                        <span>أبناء: <strong class="font-latin" id="legendKids">€691</strong></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 03 -->
+        <section id="sec-03" class="bg-white rounded-2xl shadow-brand border border-navy/5 overflow-hidden">
+          <div class="p-6 sm:p-8">
+            <div class="flex items-start gap-4 mb-5">
+              <span class="shrink-0 w-12 h-12 rounded-xl bg-orange text-white font-latin font-extrabold text-xl flex items-center justify-center shadow-orangeGlow">03</span>
+              <div>
+                <p class="text-xs font-latin font-semibold text-sky uppercase tracking-wider">Tax First: Residency Consequences</p>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-navy mt-0.5">الضرائب أولاً: تبعات الإقامة الضريبية</h2>
+              </div>
+            </div>
+            <p class="text-navy/85 leading-relaxed mb-4">
+              يُبنى التخطيط المالي السليم على استباق الالتزامات الضريبية قبل الانتقال الفعلي. بموجب <strong>قاعدة الـ 183 يوماً</strong>، يُصنَّف الفرد مقيماً ضريبياً في إسبانيا إذا تجاوز تواجده 183 يوماً (متصلة أو متقطعة) خلال السنة الميلادية الواحدة.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+              <div class="bg-bglight rounded-xl p-4 border-r-4 border-navy">
+                <h3 class="font-bold text-navy mb-1">نطاق الضريبة على الدخل العالمي</h3>
+                <p class="text-navy/80 leading-relaxed">يخضع المقيم الضريبي لضريبة الدخل الشخصية (<span class="font-latin">IRPF</span>) على كامل دخله العالمي من رواتب وتوزيعات أرباح واستثمارات، ما لم ينطبق نظام استثنائي مثل قانون بيكهام.</p>
+              </div>
+              <div class="bg-bglight rounded-xl p-4 border-r-4 border-sky">
+                <h3 class="font-bold text-navy mb-1">توقيت الدخول الاستراتيجي</h3>
+                <p class="text-navy/80 leading-relaxed">تُحدّد جدولة الوصول في النصف الأول أو الثاني من السنة بداية السنة الضريبية الأولى، ما يتيح مساحة زمنية دقيقة لإعادة هيكلة العقود وتفادي الازدواج الضريبي.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 04 -->
+        <section id="sec-04" class="bg-white rounded-2xl shadow-brand border border-navy/5 overflow-hidden">
+          <div class="p-6 sm:p-8">
+            <div class="flex items-start gap-4 mb-5">
+              <span class="shrink-0 w-12 h-12 rounded-xl bg-orange text-white font-latin font-extrabold text-xl flex items-center justify-center shadow-orangeGlow">04</span>
+              <div>
+                <p class="text-xs font-latin font-semibold text-sky uppercase tracking-wider">The Inbound Tax Regime (Beckham Law)</p>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-navy mt-0.5">نظام الضرائب للمغتربين (<span class="font-latin">Beckham Law</span>): متى يناسب القياديين ومتى يُستبعد</h2>
+              </div>
+            </div>
+            <p class="text-navy/85 leading-relaxed mb-5">
+              يتيح نظام الضرائب للمغتربين الجدد معدل ضريبة ثابت قدره <strong class="font-latin text-orange">24%</strong> حتى سقف 600,000 يورو سنوياً (بدلاً من الشرائح التصاعدية التي قد تصل إلى 47%) لمدة تصل إلى 6 سنوات ضريبية.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+              <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-5">
+                <h3 class="font-bold text-emerald-900 mb-2">الفئات المؤهلة غالباً</h3>
+                <p class="text-emerald-800 leading-relaxed">المديرون التنفيذيون والموظفون عن بُعد بعقد عمل منتظم بشرط عدم الإقامة الضريبية في إسبانيا خلال السنوات الـ 5 السابقة، مع تقديم الطلب خلال <strong>6 أشهر</strong> من التسجيل في التأمينات الاجتماعية.</p>
+              </div>
+              <div class="bg-amber-50 border border-amber-200 rounded-xl p-5">
+                <h3 class="font-bold text-amber-900 mb-2">متى يُستبعد؟</h3>
+                <p class="text-amber-800 leading-relaxed">غالباً ما يكون غير متاح للمستقلين (<span class="font-latin">Autónomos</span>) التقليديين، وقد لا يكون الأكثر كفاءة ضريبياً لأصحاب الدخول المتوسطة عند مقارنة الخصومات النظامية المتاحة.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 05 -->
+        <section id="sec-05" class="bg-white rounded-2xl shadow-brand border border-navy/5 overflow-hidden">
+          <div class="p-6 sm:p-8">
+            <div class="flex items-start gap-4 mb-5">
+              <span class="shrink-0 w-12 h-12 rounded-xl bg-orange text-white font-latin font-extrabold text-xl flex items-center justify-center shadow-orangeGlow">05</span>
+              <div>
+                <p class="text-xs font-latin font-semibold text-sky uppercase tracking-wider">Social Security Compliance</p>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-navy mt-0.5">التأمينات الاجتماعية (<span class="font-latin">Social Security</span>): تحديد نطاق السداد والـ <span class="font-latin">Autónomo / RETA</span></h2>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+              <div class="bg-bglight rounded-xl p-5 border-t-4 border-sky">
+                <h3 class="font-bold text-navy mb-2">التغطية عبر اتفاقية ثنائية</h3>
+                <p class="text-navy/85 leading-relaxed">في حال وجود اتفاقية تأمينات اجتماعية سارية تغطي العمل عن بُعد مع دولة جهة العمل، تُقدَّم شهادة تغطية رسمية تثبت استمرار السداد خارج إسبانيا.</p>
+              </div>
+              <div class="bg-bglight rounded-xl p-5 border-t-4 border-orange">
+                <h3 class="font-bold text-navy mb-2">التسجيل في نظام العمل الحر (<span class="font-latin">RETA</span>)</h3>
+                <p class="text-navy/85 leading-relaxed">يُلتزم أصحاب الأعمال والمستقلون بالتسجيل في نظام <span class="font-latin">Autónomo / RETA</span> فور صدور الإقامة، مع إمكانية الاستفادة من تعريفة السنة الأولى المخفضة <strong class="font-latin text-orange">Tarifa Plana</strong> (نحو €80 شهرياً).</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 06 -->
+        <section id="sec-06" class="bg-white rounded-2xl shadow-brand border border-navy/5 overflow-hidden">
+          <div class="p-6 sm:p-8">
+            <div class="flex items-start gap-4 mb-5">
+              <span class="shrink-0 w-12 h-12 rounded-xl bg-orange text-white font-latin font-extrabold text-xl flex items-center justify-center shadow-orangeGlow">06</span>
+              <div>
+                <p class="text-xs font-latin font-semibold text-sky uppercase tracking-wider">First Weeks on the Ground</p>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-navy mt-0.5">الأسابيع الأولى على الأرض: الإجراءات الإدارية الحاسمة</h2>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+              <div class="bg-bglight rounded-xl p-4 flex gap-3 items-start">
+                <span class="w-8 h-8 rounded-full bg-navy text-white font-latin font-bold flex items-center justify-center shrink-0">1</span>
+                <div>
+                  <h3 class="font-bold text-navy"><span class="font-latin text-primaryblue">Empadronamiento / Padrón</span></h3>
+                  <p class="text-navy/80 mt-0.5">تسجيل عنوان الإقامة في البلدية بموجب عقد الإيجار؛ شرط لازم لإصدار بطاقة الإقامة وتسجيل الأبناء في المدارس.</p>
+                </div>
+              </div>
+              <div class="bg-bglight rounded-xl p-4 flex gap-3 items-start">
+                <span class="w-8 h-8 rounded-full bg-navy text-white font-latin font-bold flex items-center justify-center shrink-0">2</span>
+                <div>
+                  <h3 class="font-bold text-navy">استخراج بطاقة الإقامة (<span class="font-latin text-primaryblue">TIE</span>)</h3>
+                  <p class="text-navy/80 mt-0.5">حجز موعد (<span class="font-latin">Cita Previa</span>)، سداد رسم <span class="font-latin">Tasa 790</span>، واستكمال البصمات البيومترية لاستلام البطاقة الفعلية.</p>
+                </div>
+              </div>
+              <div class="bg-bglight rounded-xl p-4 flex gap-3 items-start">
+                <span class="w-8 h-8 rounded-full bg-navy text-white font-latin font-bold flex items-center justify-center shrink-0">3</span>
+                <div>
+                  <h3 class="font-bold text-navy">فتح الحساب البنكي الإسباني</h3>
+                  <p class="text-navy/80 mt-0.5">تفعيل حساب محلي لتسوية الضرائب والتأمينات الاجتماعية (<span class="font-latin">Seguridad Social</span>) والمصاريف التشغيلية بسلاسة.</p>
+                </div>
+              </div>
+              <div class="bg-bglight rounded-xl p-4 flex gap-3 items-start">
+                <span class="w-8 h-8 rounded-full bg-orange text-white font-latin font-bold flex items-center justify-center shrink-0">4</span>
+                <div>
+                  <h3 class="font-bold text-navy">الهوية الرقمية (<span class="font-latin text-primaryblue">Cl@ve / Certificado Digital</span>)</h3>
+                  <p class="text-navy/80 mt-0.5">تمكّنك من إدارة كافة الإقرارات الضريبية والتوقيعات الحكومية إلكترونياً دون الحاجة للحضور الشخصي.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 07 -->
+        <section id="sec-07" class="bg-white rounded-2xl shadow-brand border border-navy/5 overflow-hidden">
+          <div class="p-6 sm:p-8">
+            <div class="flex items-start gap-4 mb-5">
+              <span class="shrink-0 w-12 h-12 rounded-xl bg-orange text-white font-latin font-extrabold text-xl flex items-center justify-center shadow-orangeGlow">07</span>
+              <div>
+                <p class="text-xs font-latin font-semibold text-sky uppercase tracking-wider">Ongoing Compliance & Renewal</p>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-navy mt-0.5">الحفاظ على صلاحية الإقامة والامتثال المستمر</h2>
+              </div>
+            </div>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-navy/85">
+              <li class="bg-bglight p-4 rounded-xl flex items-center gap-2.5"><span class="w-2.5 h-2.5 rounded-full bg-orange shrink-0"></span> الالتزام بحدود الغياب النظامية (عدم تجاوز 6 أشهر في السنة) لضمان أهلية التجديد والإقامة الدائمة.</li>
+              <li class="bg-bglight p-4 rounded-xl flex items-center gap-2.5"><span class="w-2.5 h-2.5 rounded-full bg-sky shrink-0"></span> استمرارية التدفق المالي فوق عتبة <span class="font-latin font-bold">SMI</span> وتوثيق الفواتير والتحويلات.</li>
+              <li class="bg-bglight p-4 rounded-xl flex items-center gap-2.5"><span class="w-2.5 h-2.5 rounded-full bg-navy shrink-0"></span> السداد المنتظم لاشتراكات التأمينات الاجتماعية والإقرارات الضريبية ربع السنوية.</li>
+              <li class="bg-bglight p-4 rounded-xl flex items-center gap-2.5"><span class="w-2.5 h-2.5 rounded-full bg-orange shrink-0"></span> إخطار وحدة <span class="font-latin">UGE</span> بأي تغيير جوهري في عقد العمل أو هيكل الملكية.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- SECTION 08 -->
+        <section id="sec-08" class="bg-white rounded-2xl shadow-brand border border-navy/5 overflow-hidden">
+          <div class="p-6 sm:p-8">
+            <div class="flex items-start gap-4 mb-5">
+              <span class="shrink-0 w-12 h-12 rounded-xl bg-orange text-white font-latin font-extrabold text-xl flex items-center justify-center shadow-orangeGlow">08</span>
+              <div>
+                <p class="text-xs font-latin font-semibold text-sky uppercase tracking-wider">Permit Comparison Matrix</p>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-navy mt-0.5">المفاضلة بين تصاريح الإقامة عند تداخل الأوضاع</h2>
+              </div>
+            </div>
+            <div class="overflow-x-auto rounded-xl border border-navy/10">
+              <table class="w-full text-sm text-right">
+                <thead class="bg-navy text-white">
+                  <tr>
+                    <th class="p-3.5 font-bold">التصريح</th>
+                    <th class="p-3.5 font-bold">الملف الأنسب</th>
+                    <th class="p-3.5 font-bold">نطاق النشاط داخل إسبانيا</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-navy/10">
+                  <tr class="bg-orange/5">
+                    <td class="p-3.5 font-bold text-navy">الرحّال الرقمي (<span class="font-latin text-orange">DNV</span>)</td>
+                    <td class="p-3.5 text-navy/85">رجال أعمال وتنفيذيون بإيرادات خارجية.</td>
+                    <td class="p-3.5 text-navy/85">مسموح حتى 20% فقط (للمستقلين).</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3.5 font-bold text-navy">الإقامة غير الربحية (<span class="font-latin text-sky">NLV</span>)</td>
+                    <td class="p-3.5 text-navy/85">أصحاب ملاءة مالية أو دخل سلبي دون عمل نشط.</td>
+                    <td class="p-3.5 text-navy/85">غير مسموح بممارسة أي نشاط مهني.</td>
+                  </tr>
+                  <tr class="bg-bglight/60">
+                    <td class="p-3.5 font-bold text-navy">العمل الحر (<span class="font-latin text-primaryblue">Autónomo</span>)</td>
+                    <td class="p-3.5 text-navy/85">مؤسسو أنشطة موجهة أساساً للسوق الإسباني.</td>
+                    <td class="p-3.5 text-navy/85">مسموح 100% وفق خطة عمل معتمدة.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 09 -->
+        <section id="sec-09" class="bg-white rounded-2xl shadow-brand border border-navy/5 overflow-hidden">
+          <div class="p-6 sm:p-8">
+            <div class="flex items-start gap-4 mb-5">
+              <span class="shrink-0 w-12 h-12 rounded-xl bg-orange text-white font-latin font-extrabold text-xl flex items-center justify-center shadow-orangeGlow">09</span>
+              <div>
+                <p class="text-xs font-latin font-semibold text-sky uppercase tracking-wider">For Employers & HR Leadership</p>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-navy mt-0.5">للشركات وفرق الإدارة (<span class="font-latin">HR / Employers</span>): بنود يجب حسمها قبل الموافقة على الانتقال</h2>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+              <div class="bg-bglight p-4 rounded-xl border-r-4 border-sky">
+                <h3 class="font-bold text-navy mb-1">خطاب الاعتماد المؤسسي</h3>
+                <p class="text-navy/80 leading-relaxed">إصدار خطاب رسمي يوافق صراحةً على تنفيذ المهام عن بُعد من إسبانيا مع تحديد طبيعة العقد واستمراريته.</p>
+              </div>
+              <div class="bg-bglight p-4 rounded-xl border-r-4 border-orange">
+                <h3 class="font-bold text-navy mb-1">التزامات التأمينات</h3>
+                <p class="text-navy/80 leading-relaxed">تحديد آلية السداد: استمرار التعاقد كموظف مع تغطية تأمينية، أو التحول إلى عقد استشاري مستقل (<span class="font-latin">Contractor</span>).</p>
+              </div>
+              <div class="bg-bglight p-4 rounded-xl border-r-4 border-navy">
+                <h3 class="font-bold text-navy mb-1">مخاطر المنشأة الدائمة</h3>
+                <p class="text-navy/80 leading-relaxed">تقييم المخاطر الضريبية في حال منح القيادي صلاحية توقيع العقود التجارية باسم الشركة الأم من داخل إسبانيا.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 10 -->
+        <section id="sec-10" class="bg-white rounded-2xl shadow-brand border border-navy/5 overflow-hidden">
+          <div class="p-6 sm:p-8">
+            <div class="flex items-start gap-4 mb-5">
+              <span class="shrink-0 w-12 h-12 rounded-xl bg-orange text-white font-latin font-extrabold text-xl flex items-center justify-center shadow-orangeGlow">10</span>
+              <div>
+                <p class="text-xs font-latin font-semibold text-sky uppercase tracking-wider">Advisor Selection Standards</p>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-navy mt-0.5">معايير اختيار المستشار القانوني والضريبي لإدارة ملف <span class="font-latin">VIP</span></h2>
+              </div>
+            </div>
+            <div class="bg-navy text-white rounded-xl p-5 mb-5">
+              <p class="text-sm sm:text-base leading-relaxed">
+                في الملفات عالية القيمة، لا يُقاس المستشار بالسعر بل بـ <strong class="text-orange">دقة الصياغة، سرعة التنفيذ، وحماية وضعك الضريبي</strong>. أي جهة تعدك بضمان قرار سيادي بنسبة 100% تفتقر إلى المصداقية المهنية.
+              </p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-navy/85">
+              <div class="bg-bglight p-4 rounded-xl"><strong>✓ شفافية الأتعاب:</strong> نطاق عمل مكتوب يشمل الترجمة المحلفة والرسوم الحكومية بلا بنود مفاجئة.</div>
+              <div class="bg-bglight p-4 rounded-xl"><strong>✓ تكامل ما بعد الوصول:</strong> وجود محاسب قانوني (<span class="font-latin">Gestor</span>) لإدارة الإقرارات والتأمينات فور استلام الإقامة.</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 11: INTERACTIVE EXECUTIVE CHECKLIST -->
+        <section id="sec-11" class="bg-white rounded-2xl shadow-brand border border-navy/5 overflow-hidden">
+          <div class="p-6 sm:p-8">
+            <div class="flex items-start gap-4 mb-5">
+              <span class="shrink-0 w-12 h-12 rounded-xl bg-orange text-white font-latin font-extrabold text-xl flex items-center justify-center shadow-orangeGlow">11</span>
+              <div>
+                <p class="text-xs font-latin font-semibold text-sky uppercase tracking-wider">Executive Decision Checklist</p>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-navy mt-0.5">قائمة مراجعة القرار التنفيذية</h2>
+              </div>
+            </div>
+
+            <div class="mb-6 bg-bglight p-4 rounded-xl border border-navy/10">
+              <div class="flex items-center justify-between text-sm font-bold mb-2">
+                <span>مؤشر جاهزية الملف التنفيذي</span>
+                <span class="font-latin text-orange text-lg" id="checklistPct">0%</span>
+              </div>
+              <div class="w-full h-3 bg-navy/10 rounded-full overflow-hidden">
+                <div id="checklistBar" class="h-full bg-gradient-to-l from-orange to-sky transition-all duration-300" style="width: 0%;"></div>
+              </div>
+              <p id="checklistStatus" class="text-xs text-primaryblue font-semibold mt-2">حدّد البنود المستوفاة لقياس درجة جاهزية ملفك قبل بدء التقديم.</p>
+            </div>
+
+            <div id="checklistContainer" class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </section>
+
+        <!-- SEARCHABLE 20-TERM SPANISH GLOSSARY (#glossary) -->
+        <section id="glossary" class="bg-white rounded-2xl shadow-brand border-2 border-navy/10 overflow-hidden">
+          <div class="bg-navy text-white p-6 sm:p-8">
+            <div class="flex items-start gap-4">
+              <span class="shrink-0 w-12 h-12 rounded-xl bg-orange text-white font-latin font-extrabold text-xl flex items-center justify-center shadow-orangeGlow">20</span>
+              <div>
+                <p class="text-xs font-latin font-semibold text-sky uppercase tracking-wider">Searchable Spanish Executive Glossary</p>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-white mt-0.5">أهم 20 مصطلحاً واختصاراً إسبانياً يجب معرفتها</h2>
+              </div>
+            </div>
+
+            <div class="mt-6 flex flex-col md:flex-row gap-3">
+              <div class="relative flex-1">
+                <input type="text" id="glossarySearch" placeholder="ابحث بالمصطلح، الاختصار، النطق، أو الشرح (مثال: NIE, SMI, Beckham)..."
+                  class="w-full bg-white/10 border border-white/20 focus:border-orange focus:outline-none rounded-xl px-4 py-2.5 text-sm text-white placeholder-white/60" />
+              </div>
+              <div class="flex flex-wrap gap-2" id="glossaryFilters">
+                <button data-cat="all" class="cat-btn bg-orange text-white text-xs font-bold px-3.5 py-2 rounded-lg transition-colors">الكل (20)</button>
+                <button data-cat="visa" class="cat-btn bg-white/10 hover:bg-sky text-white text-xs font-bold px-3.5 py-2 rounded-lg transition-colors">الإقامة والتأشيرات</button>
+                <button data-cat="tax" class="cat-btn bg-white/10 hover:bg-sky text-white text-xs font-bold px-3.5 py-2 rounded-lg transition-colors">الضرائب والتأمينات</button>
+                <button data-cat="admin" class="cat-btn bg-white/10 hover:bg-sky text-white text-xs font-bold px-3.5 py-2 rounded-lg transition-colors">الوثائق والإجراءات</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-6 sm:p-8 bg-bglight/60">
+            <div id="glossaryGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <!-- Populated by JS -->
+            </div>
+            <div id="noGlossaryResults" class="hidden text-center py-8 text-navy/60 font-bold">
+              لا توجد مصطلحات مطابقة لبحثك.
+            </div>
+          </div>
+        </section>
+
+        <!-- VIP ADVISORY CTA SECTION (#vip-cta) -->
+        <section id="vip-cta" class="bg-navy text-white rounded-2xl shadow-brand border-2 border-orange overflow-hidden p-8 sm:p-10 text-center space-y-5 relative">
+          <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full bg-orange/20 blur-3xl pointer-events-none"></div>
+          <div class="absolute -bottom-16 -left-16 w-48 h-48 rounded-full bg-sky/20 blur-3xl pointer-events-none"></div>
+          <div class="relative z-10 max-w-2xl mx-auto space-y-4">
+            <span class="inline-block bg-orange/20 border border-orange text-orange text-xs font-bold px-4 py-1.5 rounded-full">
+              MUNDO GATE • PRIVATE CLIENT DESK
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold leading-snug">
+              احجز استشارة <span class="font-latin text-orange">VIP</span> سرية وشاملة لملفك وملف أسرتك
+            </h2>
+            <p class="text-sm sm:text-base text-white/85 leading-relaxed">
+              لا وعود فارغة، لا رسوم خفية — تنفيذ قانوني ومالي دقيق مصمم لحماية وقتك، سرية بياناتك، واستمرارية أعمالك أثناء الانتقال إلى أوروبا.
+            </p>
+            <div class="pt-2 flex flex-wrap justify-center gap-3">
+              <button type="button" id="openModalBtn" class="bg-orange hover:bg-orange/90 text-white font-bold px-8 py-3.5 rounded-xl shadow-orangeGlow transition-all text-sm sm:text-base">
+                طلب تواصل مباشر مع المستشار التنفيذي
+              </button>
+              <a href="#sec-02" class="bg-white/10 hover:bg-sky text-white border border-white/25 font-bold px-6 py-3.5 rounded-xl transition-all text-sm sm:text-base">
+                مراجعة حاسبة الـ <span class="font-latin">SMI</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- VIP Consultation Modal (no alert()) -->
+  <div id="vipModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy/75 backdrop-blur-sm">
+    <div class="bg-white text-navy rounded-2xl shadow-2xl max-w-md w-full overflow-hidden border-t-4 border-orange">
+      <div class="p-6">
+        <div class="flex items-center justify-between mb-4">
+          <h3 class="text-lg font-extrabold text-navy">حجز استشارة <span class="font-latin text-orange">VIP</span></h3>
+          <button id="closeModalBtn" class="p-1.5 rounded-lg bg-bglight hover:bg-navy hover:text-white transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <form id="vipForm" class="space-y-3.5 text-sm">
+          <div>
+            <label class="block font-bold mb-1">الاسم الكامل</label>
+            <input type="text" required placeholder="مثال: م. أحمد..." class="w-full bg-bglight border border-navy/15 focus:border-orange focus:outline-none rounded-xl px-3.5 py-2.5" />
+          </div>
+          <div>
+            <label class="block font-bold mb-1">رقم الهاتف (واتساب)</label>
+            <input type="tel" required placeholder="+20 1X XXXX XXXX" class="w-full font-latin bg-bglight border border-navy/15 focus:border-orange focus:outline-none rounded-xl px-3.5 py-2.5 text-right" />
+          </div>
+          <div>
+            <label class="block font-bold mb-1">طبيعة النشاط</label>
+            <select class="w-full bg-bglight border border-navy/15 focus:border-orange focus:outline-none rounded-xl px-3.5 py-2.5">
+              <option>صاحب شركة / شريك مؤسس</option>
+              <option>مستثمر / صاحب رأس مال</option>
+              <option>قيادي تنفيذي عن بُعد</option>
+              <option>وكالة رقمية / تجارة إلكترونية</option>
+            </select>
+          </div>
+          <button type="submit" class="w-full bg-orange hover:bg-orange/90 text-white font-bold py-3 rounded-xl shadow-orangeGlow transition-all">
+            تأكيد طلب التواصل السري
+          </button>
+        </form>
+        <div id="vipFormSuccess" class="hidden text-center py-6 space-y-2">
+          <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 mx-auto flex items-center justify-center font-bold text-2xl">✓</div>
+          <h4 class="font-extrabold text-navy text-base">تم استلام طلبك بسرية تامة</h4>
+          <p class="text-xs text-navy/75">سيتواصل معك مكتب الاستشارات التنفيذية في Mundo Gate خلال ساعات العمل الرسمية.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Brand Footer (#0b1f3a) -->
+  <footer class="bg-navy text-white border-t-4 border-orange mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="text-center md:text-right">
+          <div class="font-latin text-2xl font-extrabold tracking-wider">
+            <span class="text-white">MUNDO</span> <span class="text-orange">GATE</span>
+          </div>
+          <p class="text-sm text-sky font-semibold mt-1">بوابتك للعالم • Visa Assistance & Executive Travel Advisory</p>
+          <p class="text-xs text-white/70 mt-2 max-w-md">
+            لا وعود فارغة، لا رسوم خفية — تنفيذ قانوني ومالي دقيق لكبار رجال الأعمال والمستثمرين.
+          </p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="#top" class="bg-white/10 hover:bg-sky text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-colors">العودة للأعلى ↑</a>
+          <a href="#vip-cta" class="bg-orange hover:bg-orange/90 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-colors">استشارة VIP</a>
+        </div>
+      </div>
+      <div class="mt-8 pt-6 border-t border-white/10 text-center text-[11px] text-white/50">
+        تنويه مهني: هذا الدليل لأغراض التقييم والتخطيط الاستراتيجي المبدئي ولا يُغني عن المراجعة القانونية أو الضريبية الرسمية. جميع النسب والقيم خاضعة للتحديثات الحكومية الإسبانية.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Script -->
+  <script>
+    // 1. Navigation Data
+    const navItems = [
+      { id: 'executive-intro', num: 'VIP', title: 'المقدمة التنفيذية والمقارنة' },
+      { id: 'sec-01', num: '01', title: 'تقييم الأهلية في 5 دقائق' },
+      { id: 'sec-02', num: '02', title: 'هندسة دخل الأسرة (SMI)' },
+      { id: 'sec-03', num: '03', title: 'تبعات الإقامة الضريبية' },
+      { id: 'sec-04', num: '04', title: 'نظام Beckham Law' },
+      { id: 'sec-05', num: '05', title: 'التأمينات الاجتماعية و RETA' },
+      { id: 'sec-06', num: '06', title: 'الأسابيع الأولى على الأرض' },
+      { id: 'sec-07', num: '07', title: 'الحفاظ على صلاحية الإقامة' },
+      { id: 'sec-08', num: '08', title: 'المفاضلة بين التصاريح' },
+      { id: 'sec-09', num: '09', title: 'للشركات وفرق الإدارة (HR)' },
+      { id: 'sec-10', num: '10', title: 'معايير اختيار المستشار' },
+      { id: 'sec-11', num: '11', title: 'قائمة مراجعة القرار' },
+      { id: 'glossary', num: '20', title: 'قاموس المصطلحات الإسبانية' },
+    ];
+
+    const desktopNav = document.getElementById('desktopNavList');
+    const mobileNav = document.getElementById('mobileNavList');
+
+    navItems.forEach((item) => {
+      const linkHTML = `
+        <a href="#${item.id}" data-target="${item.id}" class="nav-link flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs sm:text-sm text-white/85 hover:bg-white/10 hover:text-white transition-all duration-200">
+          <span class="nav-num font-latin font-bold text-[11px] w-8 h-7 rounded-lg bg-white/10 text-sky flex items-center justify-center shrink-0 transition-colors">${item.num}</span>
+          <span class="truncate">${item.title}</span>
+        </a>`;
+      desktopNav.insertAdjacentHTML('beforeend', linkHTML);
+      mobileNav.insertAdjacentHTML('beforeend', linkHTML);
+    });
+
+    // Mobile Drawer Toggle
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => mobileDrawer.classList.remove('hidden'));
+    document.getElementById('closeMobileMenu').addEventListener('click', () => mobileDrawer.classList.add('hidden'));
+    document.getElementById('mobileBackdrop').addEventListener('click', () => mobileDrawer.classList.add('hidden'));
+    mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileDrawer.classList.add('hidden')));
+
+    // Reading Progress Bar & ScrollSpy
+    const progressBar = document.getElementById('readingProgress');
+    const allNavLinks = document.querySelectorAll('.nav-link');
+    const sections = navItems.map(i => document.getElementById(i.id));
+
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.round((scrollTop / docHeight) * 100)) : 0;
+      progressBar.style.width = pct + '%';
+
+      let currentId = 'executive-intro';
+      sections.forEach(sec => {
+        if (sec && scrollTop >= sec.offsetTop - 160) currentId = sec.id;
+      });
+      allNavLinks.forEach(link => link.classList.toggle('active', link.dataset.target === currentId));
+    });
+
+    // 2. Interactive SMI Household Income Calculator
+    const smiInput = document.getElementById('smiInput');
+    const spouseToggle = document.getElementById('spouseToggle');
+    const decChildren = document.getElementById('decChildren');
+    const incChildren = document.getElementById('incChildren');
+    const childrenCountEl = document.getElementById('childrenCount');
+    let childrenCount = 2;
+
+    function formatEUR(val) {
+      return '€' + Math.round(val).toLocaleString('en-US');
+    }
+
+    function updateCalculator() {
+      const smi = Math.max(0, parseFloat(smiInput.value) || 0);
+      const mainAmt = smi * 2.0;
+      const spouseAmt = spouseToggle.checked ? smi * 0.75 : 0;
+      const kidsAmt = childrenCount * smi * 0.25;
+      const totalMonthly = mainAmt + spouseAmt + kidsAmt;
+      const totalAnnual = totalMonthly * 12;
+
+      document.getElementById('mainApplicantAmt').textContent = formatEUR(mainAmt);
+      document.getElementById('totalMonthlyAmt').textContent = formatEUR(totalMonthly);
+      document.getElementById('totalAnnualAmt').textContent = formatEUR(totalAnnual);
+      document.getElementById('legendMain').textContent = formatEUR(mainAmt);
+      document.getElementById('legendSpouse').textContent = formatEUR(spouseAmt);
+      document.getElementById('legendKids').textContent = formatEUR(kidsAmt);
+
+      if (totalMonthly > 0) {
+        document.getElementById('barMain').style.width = (mainAmt / totalMonthly * 100) + '%';
+        document.getElementById('barSpouse').style.width = (spouseAmt / totalMonthly * 100) + '%';
+        document.getElementById('barKids').style.width = (kidsAmt / totalMonthly * 100) + '%';
+      }
+    }
+
+    smiInput.addEventListener('input', updateCalculator);
+    spouseToggle.addEventListener('change', updateCalculator);
+    decChildren.addEventListener('click', () => { if (childrenCount > 0) { childrenCount--; childrenCountEl.textContent = childrenCount; updateCalculator(); } });
+    incChildren.addEventListener('click', () => { if (childrenCount < 10) { childrenCount++; childrenCountEl.textContent = childrenCount; updateCalculator(); } });
+    updateCalculator();
+
+    // 3. Interactive Executive Checklist
+    const checklistItems = [
+      'إثبات أقدمية الشركة أو النشاط (عام كامل أو 3 أشهر استثناءً)',
+      'السجل التجاري والبطاقة الضريبية محدثان وموثقان',
+      'إثبات دخل شهري ثابت يغطي الأسرة بالكامل وفق معيار SMI',
+      'إثبات أن 80% على الأقل من الإيرادات تأتي من خارج إسبانيا',
+      'خطاب موافقة رسمي أو عقد عمل عن بُعد ساري المفعول',
+      'مؤهل جامعي أو إثبات 3 سنوات خبرة مهنية موثقة',
+      'صحيفة حالة جنائية حديثة مصدّقة بختم الأبوستيل (Apostille)',
+      'ترجمة محلفة ومعتمدة إلى الإسبانية (Traducción Jurada)',
+      'تأمين صحي خاص شامل للأسرة بدون نسبة تحمل (Sin Copago)',
+      'خطة ضريبية وتأمينية معتمدة (Beckham Law أو Autónomo / RETA)'
+    ];
+
+    const checklistContainer = document.getElementById('checklistContainer');
+    checklistItems.forEach((text, idx) => {
+      checklistContainer.insertAdjacentHTML('beforeend', `
+        <label class="flex items-center gap-3 bg-bglight hover:bg-sky/10 p-3.5 rounded-xl border border-navy/10 cursor-pointer transition-colors select-none">
+          <input type="checkbox" class="chk-item w-5 h-5 accent-orange rounded shrink-0" data-idx="${idx}" />
+          <span class="text-sm font-semibold text-navy/90">${text}</span>
+        </label>
+      `);
+    });
+
+    const checklistPct = document.getElementById('checklistPct');
+    const checklistBar = document.getElementById('checklistBar');
+    const checklistStatus = document.getElementById('checklistStatus');
+
+    document.querySelectorAll('.chk-item').forEach(cb => cb.addEventListener('change', () => {
+      const checked = document.querySelectorAll('.chk-item:checked').length;
+      const pct = Math.round((checked / checklistItems.length) * 100);
+      checklistPct.textContent = pct + '%';
+      checklistBar.style.width = pct + '%';
+      if (pct === 0) checklistStatus.textContent = 'حدّد البنود المستوفاة لقياس درجة جاهزية ملفك قبل بدء التقديم.';
+      else if (pct < 60) checklistStatus.textContent = 'ملف قيد الاستكمال — توجد متطلبات رئيسية تتطلب تجهيزاً قبل التقديم.';
+      else if (pct < 100) checklistStatus.textContent = 'مستوى جاهزية متقدم — جاهز للمراجعة القانونية والضريبية النهائية.';
+      else checklistStatus.textContent = 'مكتمل بنسبة 100% — الملف جاهز لإجراءات التقديم التنفيذي.';
+    }));
+
+    // 4. Searchable 20-Term Spanish Glossary
+    const glossaryTerms = [
+      { term: 'DNV', pron: 'دي إن في', cat: 'visa', desc: 'إقامة الرحّال الرقمي في إسبانيا (Digital Nomad Visa) لأصحاب الأعمال والتنفيذيين العاملين عن بُعد خارج إسبانيا.' },
+      { term: 'SMI', pron: 'إس إم آي', cat: 'visa', desc: 'الحد الأدنى للأجور في إسبانيا (Salario Mínimo Interprofesional)، وهو المعيار الرسمي لحساب متطلب الدخل الشهري.' },
+      { term: 'UGE / UGE-CE', pron: 'أو خي إيه', cat: 'visa', desc: 'وحدة الشركات الكبرى والقطاعات الاستراتيجية المختصة بدراسة وإصدار إقامات DNV من داخل إسبانيا.' },
+      { term: 'NIE', pron: 'نييه', cat: 'admin', desc: 'رقم الهوية الضريبية والقانونية للأجنبي في إسبانيا، ويُستخدم في العقود والحسابات البنكية والأملاك.' },
+      { term: 'TIE', pron: 'تييه', cat: 'visa', desc: 'بطاقة الإقامة الأوروبية البيومترية الفعلية التي تثبت وضعك القانوني وتتيح الحركة الحرة داخل دول الشنغن.' },
+      { term: 'Empadronamiento / Padrón', pron: 'إمبادرونامينتو', cat: 'admin', desc: 'شهادة قيد عنوان السكن لدى البلدية المحلية؛ أساسية لإصدار TIE وإلحاق الأبناء بالمدارس.' },
+      { term: 'Cita Previa', pron: 'سيتا بريبيا', cat: 'admin', desc: 'نظام حجز المواعيد المسبقة لدى الدوائر الحكومية والشرطة والبلديات في إسبانيا.' },
+      { term: 'Autónomo', pron: 'أوتونومو', cat: 'tax', desc: 'وضع العمل الحر / الممارسة المهنية المستقلة المسجلة رسمياً في إسبانيا.' },
+      { term: 'RETA', pron: 'ريتا', cat: 'tax', desc: 'النظام الخاص للتأمينات الاجتماعية لأصحاب العمل الحر والمستقلين في إسبانيا.' },
+      { term: 'Tarifa Plana', pron: 'تاريفا بلانا', cat: 'tax', desc: 'تعريفة اشتراك تأميني مخفضة تُمنح للمسجلين الجدد في نظام Autónomo خلال السنة الأولى.' },
+      { term: 'Seguridad Social', pron: 'سيجوريداد سوسيال', cat: 'tax', desc: 'هيئة التأمينات الاجتماعية الإسبانية المسؤولة عن الاشتراكات والتغطية الصحية الحكومية.' },
+      { term: 'Hacienda / AEAT', pron: 'أسيندا', cat: 'tax', desc: 'الوكالة الحكومية لمصلحة الضرائب الإسبانية المسؤولة عن الإقرارات والتحصيل الضريبي.' },
+      { term: 'IRPF', pron: 'آي آر بي إف', cat: 'tax', desc: 'ضريبة الدخل الشخصية المفروضة على المقيمين ضريبياً في إسبانيا وفق شرائح تصاعدية.' },
+      { term: 'Beckham Law', pron: 'بيكهام لو', cat: 'tax', desc: 'النظام الضريبي الاستثنائي للمغتربين الجدد (ضريبة ثابتة 24% حتى 600 ألف يورو للمؤهلين).' },
+      { term: 'Apostille', pron: 'أبوستيل', cat: 'admin', desc: 'تصديق اتفاقية لاهاي الدولي الذي يمنح الوثائق الرسمية حجية قانونية معتمدة في إسبانيا.' },
+      { term: 'Traducción Jurada', pron: 'ترادوكسيون خورادا', cat: 'admin', desc: 'الترجمة المحلفة والمختومة الصادرة عن مترجم معتمد رسمياً لدى وزارة الخارجية الإسبانية.' },
+      { term: 'Antecedentes Penales', pron: 'أنتيسيدينتيس بيناليس', cat: 'admin', desc: 'صحيفة الحالة الجنائية الرسمية المطلوبة لإثبات خلو السجل الجنائي.' },
+      { term: 'Tasa 790', pron: 'تاسا 790', cat: 'admin', desc: 'نموذج وإيصال سداد الرسوم الحكومية لإصدار تصريح الإقامة أو بطاقة TIE.' },
+      { term: 'Cl@ve / Certificado Digital', pron: 'كلافي', cat: 'admin', desc: 'الهوية الرقمية المعتمدة لإنجاز كافة الإجراءات الحكومية والضريبية والتوقيع الإلكتروني عن بُعد.' },
+      { term: 'NLV', pron: 'إن إل في', cat: 'visa', desc: 'تأشيرة الإقامة غير الربحية (Non-Lucrative Visa) المخصصة للإقامة دون ممارسة نشاط عمل.' }
+    ];
+
+    const catLabels = {
+      visa: { label: 'إقامة وتأشيرات', cls: 'bg-orange/15 text-orange' },
+      tax: { label: 'ضرائب وتأمينات', cls: 'bg-sky/15 text-primaryblue' },
+      admin: { label: 'وثائق وإجراءات', cls: 'bg-navy/10 text-navy' }
+    };
+
+    const glossaryGrid = document.getElementById('glossaryGrid');
+    const noResults = document.getElementById('noGlossaryResults');
+    const searchInput = document.getElementById('glossarySearch');
+    let activeCat = 'all';
+
+    function renderGlossary() {
+      const q = searchInput.value.trim().toLowerCase();
+      const filtered = glossaryTerms.filter(item => {
+        const matchCat = activeCat === 'all' || item.cat === activeCat;
+        const matchQ = !q || item.term.toLowerCase().includes(q) || item.pron.includes(q) || item.desc.includes(q);
+        return matchCat && matchQ;
+      });
+      glossaryGrid.innerHTML = '';
+      if (filtered.length === 0) { noResults.classList.remove('hidden'); return; }
+      noResults.classList.add('hidden');
+      filtered.forEach(item => {
+        const badge = catLabels[item.cat];
+        glossaryGrid.insertAdjacentHTML('beforeend', `
+          <div class="bg-white rounded-xl p-4 shadow-sm border border-navy/10 hover:border-sky transition-all">
+            <div class="flex items-start justify-between gap-2 mb-2">
+              <div>
+                <h3 class="font-latin font-bold text-base text-navy">${item.term}</h3>
+                <span class="text-xs font-semibold text-orange">النطق: ${item.pron}</span>
+              </div>
+              <span class="text-[10px] font-bold px-2.5 py-1 rounded-full shrink-0 ${badge.cls}">${badge.label}</span>
+            </div>
+            <p class="text-xs sm:text-sm text-navy/80 leading-relaxed">${item.desc}</p>
+          </div>
+        `);
+      });
+    }
+
+    searchInput.addEventListener('input', renderGlossary);
+    document.querySelectorAll('.cat-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.cat-btn').forEach(b => { b.classList.remove('bg-orange'); b.classList.add('bg-white/10'); });
+        btn.classList.remove('bg-white/10'); btn.classList.add('bg-orange');
+        activeCat = btn.dataset.cat;
+        renderGlossary();
+      });
+    });
+    renderGlossary();
+
+    // 5. VIP Modal Handlers
+    const vipModal = document.getElementById('vipModal');
+    const vipForm = document.getElementById('vipForm');
+    const vipFormSuccess = document.getElementById('vipFormSuccess');
+
+    document.getElementById('openModalBtn').addEventListener('click', () => {
+      vipForm.classList.remove('hidden');
+      vipFormSuccess.classList.add('hidden');
+      vipModal.classList.remove('hidden');
+      vipModal.classList.add('flex');
+    });
+    document.getElementById('closeModalBtn').addEventListener('click', () => {
+      vipModal.classList.add('hidden');
+      vipModal.classList.remove('flex');
+    });
+    vipForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      vipForm.classList.add('hidden');
+      vipFormSuccess.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
