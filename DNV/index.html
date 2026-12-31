@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mundo Gate | إقامة الرحّال الرقمي في إسبانيا</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Saira:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#FE7D02;--navy:#0B1F3A;--deep:#061427;--paper:#FEFCF8;--sand:#F8F3E8;--ink:#14191F;--muted:#6F6A64;--line:#ECE6DA;
+--head:Saira,Cairo,sans-serif;--serif:Saira,Cairo,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{font-family:Saira,Cairo,sans-serif;font-weight:300;color:var(--ink);background:var(--paper);line-height:1.85;font-size:15.5px}
+html[lang=ar] body{font-weight:400;font-size:16.5px;line-height:2}
+b,strong{font-weight:600}
+.num{font-family:Saira,sans-serif;direction:ltr;unicode-bidi:isolate}
+.wrap{max-width:820px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
+header .wrap{max-width:none;padding:0 32px;display:flex;align-items:center;justify-content:space-between;height:88px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;direction:ltr}
+
+.actions{display:flex;gap:24px;align-items:center}
+.btn{font:inherit;font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;border:0;background:none;color:#fff;padding:8px 0;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn.solid{color:var(--orange)}
+html[lang=ar] .btn{letter-spacing:0;font-size:14px}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.hero{background:var(--navy);color:var(--paper);padding:92px 0 68px}
+.hero svg{display:none}
+.eyebrow{font-size:11.5px;font-weight:700;color:var(--orange);letter-spacing:.32em;text-transform:uppercase}
+html[lang=ar] .eyebrow{letter-spacing:0;font-size:14px}
+h1,h2,h3,summary,.stats b,.card i,.step i,.row .num{font-family:var(--head)}
+h1{font-size:clamp(31px,4.6vw,45px);line-height:1.14;font-weight:700;text-transform:uppercase;margin:22px 0 20px}
+html[lang=ar] h1{line-height:1.45}
+h1 span,h2 span{color:var(--orange)}
+.lead{font-family:var(--serif);font-style:italic;font-weight:400;font-size:19px;line-height:1.7;max-width:620px;opacity:.92}
+html[lang=ar] .lead{font-size:22px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:48px;padding-top:32px;border-top:1px solid rgba(255,255,255,.14)}
+.stats b{display:block;font-size:38px;line-height:1.1;color:var(--orange);margin-bottom:8px}
+.stats p{font-size:10.5px;font-weight:400;letter-spacing:.1em;text-transform:uppercase;line-height:1.55;opacity:.75}
+html[lang=ar] .stats p{font-size:13px;letter-spacing:0;line-height:1.7}
+.toc{background:var(--sand);border-inline-start:4px solid var(--navy);padding:28px 30px;margin-top:64px}
+.toc ol{columns:2;column-gap:48px;list-style:none;counter-reset:t;margin-top:14px;font-size:13.5px}
+.toc li{counter-increment:t;padding:4px 0;break-inside:avoid}
+.toc li::before{content:counter(t,decimal-leading-zero);font-family:Saira,sans-serif;font-weight:700;color:var(--navy);margin-inline-end:10px}
+.toc a{color:var(--ink);text-decoration:none}.toc a:hover{text-decoration:underline;text-decoration-color:var(--orange)}
+section{padding:80px 0 0}
+h2{font-size:clamp(24px,3vw,31px);line-height:1.22;font-weight:700;text-transform:uppercase;margin:12px 0 24px}
+html[lang=ar] h2{line-height:1.55}
+h2 span{color:#C25E00}
+.body p{margin-bottom:18px;max-width:690px}
+.req{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:var(--sand);border-top:2px solid var(--orange);padding:26px}
+.card i{display:block;font-style:normal;font-size:34px;line-height:1.1;font-weight:700;color:var(--navy);margin-bottom:12px}
+h3{font-size:17px;font-weight:700;text-transform:uppercase;margin-bottom:8px;line-height:1.5}
+.card p,.step p{color:var(--muted);font-size:14px}
+#income{background:var(--deep);color:var(--paper);margin-top:88px;padding:68px 0}
+#income h2 span{color:var(--orange)}
+.rows{background:var(--navy)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 26px;border-bottom:1px solid rgba(255,255,255,.09)}
+.row strong{font-weight:400;font-size:14.5px}.row .num{font-size:26px;font-weight:700;color:var(--orange);white-space:nowrap}
+.note{font-size:12.5px;opacity:.65;margin-top:18px;border-inline-start:2px solid var(--orange);padding-inline-start:16px}
+.list{list-style:none;max-width:690px}
+.list li{padding:14px 0;padding-inline-start:26px;border-bottom:1px solid var(--line);position:relative}
+.list li::before{content:"";position:absolute;inset-inline-start:0;top:25px;width:7px;height:7px;background:var(--orange)}
+.list b{display:block}
+.quote{margin-top:72px}
+.quote .wrap>div{background:var(--sand);border-inline-start:4px solid var(--navy);padding:34px 36px}
+.quote p{font-family:var(--serif);font-style:italic;font-weight:400;font-size:21px;line-height:1.65;margin-bottom:14px}
+.quote small{font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--navy)}
+html[lang=ar] .quote small{letter-spacing:0;font-size:14px}
+.figs{display:grid;gap:12px;margin-top:40px;grid-template-columns:1fr}
+.figs.duo{grid-template-columns:1.4fr 1fr}
+.ph{background:var(--sand);border:1px dashed #C9BFAA;aspect-ratio:3/2;display:grid;place-items:center;text-align:center;padding:20px;color:var(--muted);font-size:13px}
+.figs.duo .ph{aspect-ratio:auto;min-height:340px}
+.cap{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:14.5px;margin-top:12px}
+.about{display:grid;grid-template-columns:240px 1fr;gap:36px;align-items:start}
+.about .ph{aspect-ratio:3/4}
+.step{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:24px 0;border-bottom:1px solid var(--line)}
+.step i{font-style:normal;font-size:29px;line-height:1.1;font-weight:700;color:var(--navy)}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:700;font-size:16.5px;text-transform:uppercase;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--orange);font-size:20px}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:10px;color:var(--muted)}
+.cta{margin-top:96px;background:var(--navy);color:var(--paper);padding:56px 0;text-align:center}
+.cta .lead{font-size:23px;max-width:560px;margin:14px auto 28px;opacity:1}
+.cta .go,form button{font:inherit;font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;background:var(--orange);color:var(--deep);border:0;padding:18px 40px;cursor:pointer}
+html[lang=ar] .cta .go,html[lang=ar] form button{font-size:15px;letter-spacing:0}
+.cta .sub{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.8;margin-top:22px}
+html[lang=ar] .cta .sub{letter-spacing:0;font-size:13.5px}
+form{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:8px;text-align:start}
+form[hidden]{display:none}
+label{font-size:12px;font-weight:600}
+input,select{display:block;width:100%;font:inherit;font-size:16px;padding:8px 12px;border:0;background:var(--paper);color:var(--ink);margin-top:6px;height:48px}
+form button{grid-column:1/-1}
+footer{background:var(--deep);color:var(--paper);text-align:center;padding:48px 0 32px;font-size:11.5px}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:26px;letter-spacing:.14em;text-transform:uppercase}
+html[lang=ar] footer{font-size:13px}html[lang=ar] footer nav{letter-spacing:0}
+footer nav a{color:var(--orange);text-decoration:none}
+footer p{opacity:.6;max-width:640px;margin:22px auto 0}
+footer a{color:inherit}
+@media(max-width:700px){
+ .stats,.req,form,.about,.figs.duo{grid-template-columns:1fr}.toc ol{columns:1}.about .ph{max-width:220px}
+ header .wrap{padding:0 18px;height:72px}.actions{gap:18px}.btn{letter-spacing:.1em}
+ .hero{padding:56px 0 48px}.row{padding:16px 18px}.row .num{font-size:22px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html[lang=ar] .stats b.num{text-align:right}
+.hwrap{max-width:1040px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center}
+.hero{padding:64px 0 72px}
+.go{display:inline-block;font:inherit;font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;background:var(--orange);color:var(--deep);border:0;padding:16px 34px;cursor:pointer;text-decoration:none}
+html[lang=ar] .go{font-size:15px;letter-spacing:0}
+.hero .go{margin-top:30px}
+.portrait{justify-self:center;width:100%;max-width:370px}
+.portrait img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 0 0;border:1px solid var(--orange);padding:9px}
+.portrait figcaption{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:12px;font-size:12.5px}
+.portrait figcaption span{opacity:.65}
+.check{background:var(--sand);border-top:2px solid var(--orange);padding:34px;margin-top:56px}
+.check h3{font-size:22px;margin:10px 0 22px}
+.q{font-size:12px;font-weight:600;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chips button{font:inherit;font-size:14px;background:var(--paper);color:var(--ink);border:1px solid var(--line);padding:9px 20px;cursor:pointer;min-width:52px}
+.chips button.num{font-family:Saira,sans-serif;font-size:17px;font-weight:700}
+.chips button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.result{background:var(--navy);color:var(--paper);padding:22px 26px;margin-bottom:20px}
+.result small{display:block;font-size:12px;opacity:.7}
+.result b{display:block;font-size:46px;line-height:1.25;color:var(--orange)}
+html[lang=ar] .result b{text-align:right}
+.result p{font-size:13.5px;opacity:.85}
+.jump{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px;padding-top:30px;font-size:13px}
+.jump a{color:var(--navy);text-decoration:none;border-bottom:2px solid var(--orange);font-weight:600}
+.sub-h{font-size:19px;margin:44px 0 6px}
+.path{margin-top:30px}
+.city{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:18px;color:var(--navy)}
+.city::before{content:"";width:14px;height:14px;border-radius:50%;border:3px solid var(--orange);margin-inline-start:1px}
+.city.end::before{display:none}
+.city svg{width:24px;height:24px;color:var(--orange);transform:rotate(180deg);margin-inline-start:-4px}
+.path ol{list-style:none;margin-inline-start:7px;border-inline-start:2px dashed var(--orange);padding:14px 0}
+.path li{position:relative;padding-block:14px;padding-inline-start:34px}
+.path li::before{content:"";position:absolute;inset-inline-start:-6px;top:23px;width:10px;height:10px;border-radius:50%;background:var(--navy)}
+.path li h3{margin-bottom:4px}
+.path li p{color:var(--muted);font-size:14px}
+@media(max-width:800px){.hwrap{grid-template-columns:1fr;gap:40px}.portrait{max-width:300px}.hero{padding:44px 0 48px}}
+@media(max-width:700px){.check{padding:24px 18px}.chips button{padding:9px 14px;min-width:46px}.result b{font-size:38px}}
+html{scroll-padding-top:88px}
+header .wrap{height:132px;transition:height .25s}
+.brand .full{width:168px;height:auto}
+.brand .mark{display:none;height:48px;width:auto}
+header.small .wrap{height:72px}
+header.small .full{display:none}
+header.small .mark{display:block}
+.flogo{display:block;width:220px;max-width:70%;height:auto;margin:0 auto 30px}
+@media(max-width:700px){header .wrap{height:112px}.brand .full{width:136px}header.small .wrap{height:68px}.brand .mark{height:42px}}
+/* header logo: full lockup morphs into icon + name. Uniform scale only, never stretched */
+.brand{position:relative;display:block;width:230px;height:100%;flex:none}
+.brand .full,.brand .compact{position:absolute;top:50%;left:0}
+html[dir=rtl] .brand .full,html[dir=rtl] .brand .compact{left:auto;right:0}
+.brand .full{transform:translateY(-50%);transform-origin:left center;transition:opacity .35s,transform .55s cubic-bezier(.2,.8,.2,1);animation:logo-in .9s cubic-bezier(.2,.8,.2,1) backwards}
+html[dir=rtl] .brand .full{transform-origin:right center}
+.compact{display:flex;align-items:center;gap:10px;transform:translateY(-50%);pointer-events:none;direction:ltr}
+header .brand .mark{display:block;height:44px;width:auto;opacity:0;transform:translateY(-26px) rotate(-14deg) scale(.6);transition:opacity .3s,transform .6s cubic-bezier(.3,1.6,.5,1)}
+.name{display:block;height:19px;overflow:hidden;clip-path:inset(0 100% 0 0);transition:clip-path .6s .15s cubic-bezier(.2,.8,.2,1)}
+.name img{display:block;width:150px;height:auto}
+header.small .full{display:block;opacity:0;transform:translateY(-50%) scale(.45)}
+header.small .mark{display:block;opacity:1;transform:none}
+header.small .name{clip-path:inset(0)}
+.brand:hover .mark{transform:rotate(-6deg) scale(1.08)}
+@keyframes logo-in{from{opacity:0;transform:translateY(-20%) scale(.9)}to{opacity:1;transform:translateY(-50%)}}
+header{box-shadow:0 0 0 rgba(0,0,0,0);transition:box-shadow .3s}
+header.small{box-shadow:0 10px 30px rgba(2,8,18,.28)}
+.bar{position:absolute;inset-inline:0;bottom:0;height:2px;background:var(--orange);transform:scaleX(0);transform-origin:left}
+html[dir=rtl] .bar{transform-origin:right}
+.hnav{display:flex;gap:22px;font-size:12.5px;opacity:0;visibility:hidden;transform:translateY(8px);transition:.35s}
+header.small .hnav{opacity:1;visibility:visible;transform:none}
+.hnav a{color:#fff;text-decoration:none;padding:6px 0;background:linear-gradient(var(--orange),var(--orange)) center bottom/0 2px no-repeat;transition:background-size .3s,opacity .3s;opacity:.7}
+.hnav a:hover,.hnav a.on{opacity:1;background-size:100% 2px}
+/* reveal and feedback */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.card,.chips button,.go{transition:transform .25s,box-shadow .25s,background-color .2s,color .2s,opacity .6s}
+.card:hover{box-shadow:0 14px 30px rgba(11,31,58,.09)}
+.go:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(254,125,2,.3)}
+.chips button:hover{border-color:var(--navy)}
+.chips button:active,.go:active{transform:scale(.97)}
+.result b.pop{animation:pop .45s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{from{opacity:.2;transform:translateY(10px)}to{opacity:1;transform:none}}
+.dock{display:none}
+@media(max-width:1000px){.hnav{display:none}}
+@media(max-width:700px){
+ #navcta{display:none}.brand{width:175px}.name img{width:112px}.name{height:14px}header .brand .mark{height:36px}.compact{gap:7px}
+ .dock{display:block;position:fixed;inset-inline:0;bottom:0;z-index:6;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--deep);text-align:center;transform:translateY(110%);visibility:hidden;transition:.4s}
+ .dock.show{transform:none;visibility:visible}.dock .go{display:block;padding:14px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+/* readiness checklist */
+.ready{--p:0;margin-top:28px}
+.meter p{font-size:14px}.meter b{font-size:44px;color:var(--orange);line-height:1.2}
+.track{position:relative;height:26px;margin:2px 14px 26px}
+.track::before,.flown{content:"";position:absolute;inset-inline-start:0;top:12px;border-top:2px dashed #CBD2DE;width:100%}
+.flown{border-color:var(--orange);width:calc(var(--p)*100%);transition:width .5s}
+.track svg{position:absolute;top:1px;inset-inline-start:calc(var(--p)*100% - 12px);width:24px;height:24px;color:var(--orange);transform:rotate(90deg);transition:inset-inline-start .5s}
+html[dir=rtl] .track svg{transform:rotate(-90deg)}
+fieldset{border:0;margin-bottom:26px;min-width:0}
+legend{font-family:var(--head);font-weight:700;font-size:13px;color:var(--navy);padding-bottom:8px}
+.ck{display:flex;gap:16px;align-items:flex-start;padding:16px 4px;border-bottom:1px solid var(--line);cursor:pointer;font-weight:400}
+.ck:first-of-type{border-top:1px solid var(--line)}
+.ck input{flex:none;width:22px;height:22px;margin:3px 0 0;padding:0;accent-color:var(--orange);cursor:pointer}
+.ck strong{display:block;font-size:15.5px;font-weight:600;line-height:1.6}
+.ck small{display:block;font-size:13.5px;color:var(--muted);line-height:1.8}
+.ck:hover{background:var(--sand)}
+.ck:has(input:checked) strong{color:var(--navy);text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:5px}
+/* type: Saira for English, Cairo for Arabic */
+h1,h2,h3,summary{text-transform:none}
+h1{font-weight:700;line-height:1.18}h2{line-height:1.3}
+.lead,.quote p,.cap{font-style:normal;font-weight:300}
+html[lang=ar] *:not(.num){font-family:Cairo,sans-serif!important}
+html[lang=ar] *,html[lang=ar] *::before,html[lang=ar] *::after{letter-spacing:0!important;font-style:normal!important}
+html[lang=ar] .lead,html[lang=ar] .quote p{font-weight:400;font-size:19px;line-height:1.9}
+html[lang=ar] h1{line-height:1.5}html[lang=ar] h2{line-height:1.55}
+.trust{padding-top:64px;text-align:center}
+.trust h2{margin-top:0;margin-bottom:28px}
+.trust p{max-width:640px;margin:0 auto 28px}
+.trust ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 32px;text-align:start}
+.trust li{border-top:1px solid var(--line);padding:14px 0;padding-inline-start:22px;position:relative;font-size:14px}
+.trust li::before{content:"";position:absolute;inset-inline-start:0;top:24px;width:8px;height:8px;background:var(--orange)}
+@media(max-width:700px){.trust{padding-top:44px}.trust ul{grid-template-columns:1fr}}
+.hwrap{display:block;max-width:820px;text-align:center}
+.hero{padding:72px 0 80px}
+.hero .lead{margin-inline:auto}
+.route{display:flex;align-items:center;justify-content:center;gap:12px;font-size:13px;font-weight:600;margin-bottom:30px}
+.route i{width:min(180px,30vw);border-top:2px dashed var(--orange)}
+.hero .route svg{display:block;position:static;opacity:1;width:22px;height:22px;color:var(--orange);transform:rotate(90deg);margin-inline-start:-10px}
+html[dir=rtl] .route svg{transform:rotate(-90deg)}
+@media(max-width:800px){.hero{padding:48px 0 52px}}
+.hwrap{max-width:820px;text-align:start}
+.hero .lead{margin-inline:0;max-width:600px}
+.hero .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px;padding-top:36px;border-top:1px solid rgba(255,255,255,.18);text-align:start}
+.hero .go{margin-top:36px}
+.trust{text-align:start}
+.trust ul{margin-top:0}
+@media(max-width:700px){.hero .stats{gap:14px}.hero .stats b{font-size:26px}.hero .stats p{font-size:11px}}
+.hero .stats b{font-weight:700}
+html[lang=en] .hero h1{text-transform:uppercase}
+header .wrap{height:100px}.brand .full{width:132px}header.small .wrap{height:64px}
+@media(max-width:700px){header .wrap{height:88px}.brand .full{width:112px}header.small .wrap{height:60px}}
+header .wrap{position:relative;justify-content:flex-start}
+header .brand{position:absolute;top:0;inset-inline-start:calc(50% - 115px);transition:inset-inline-start .6s cubic-bezier(.2,.8,.2,1)}
+header.small .brand{inset-inline-start:32px}
+header .brand .full{left:49px;transform-origin:center}
+html[dir=rtl] header .brand .full{left:auto;right:49px}
+.hnav{margin-inline-start:auto}
+.actions{margin-inline-start:auto}
+@media(max-width:1000px){.hnav{display:none}}
+@media(max-width:700px){header .brand{inset-inline-start:calc(50% - 87.5px)}header.small .brand{inset-inline-start:18px}header .brand .full{left:31.5px}html[dir=rtl] header .brand .full{left:auto;right:31.5px}}
+html[dir=rtl] header .brand{left:auto;right:calc(50% - 115px);transition:right .6s cubic-bezier(.2,.8,.2,1)}
+html[dir=ltr] header .brand{right:auto;left:calc(50% - 115px);transition:left .6s cubic-bezier(.2,.8,.2,1)}
+html[dir=rtl] header.small .brand{left:auto;right:32px}
+html[dir=ltr] header.small .brand{right:auto;left:32px}
+@media(max-width:700px){html[dir=rtl] header .brand{right:calc(50% - 87.5px)}html[dir=ltr] header .brand{left:calc(50% - 87.5px)}html[dir=rtl] header.small .brand{right:18px}html[dir=ltr] header.small .brand{left:18px}}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] h3,html[lang=en] summary,html[lang=en] legend,html[lang=en] .ck strong,html[lang=en] .list b{text-transform:uppercase}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="brand" href="#top" aria-label="Mundo Gate"><img class="full" src="assets/logo-full.png" alt="Mundo Gate - Visa Assistance &amp; Travel Advisory"><span class="compact"><img class="mark" src="assets/logo-icon.png" alt=""><span class="name"><img src="assets/logo-word.png" alt=""></span></span></a>
+ <nav class="hnav"></nav><div class="actions"><button class="btn" id="lang" type="button">English</button><a class="btn solid" href="#start" id="navcta"></a></div>
+</div><div class="bar"></div></header><div class="dock"></div>
+<main id="page"></main>
+<footer id="foot"></footer>
+<script>
+const WA='201043148481';
+// every string is [Arabic (Egyptian), English]
+let L=0;
+const t=p=>p[L];
+const n=s=>`<span class="num">${s}</span>`;
+
+const toc=[
+ ['what',['يعني إيه إقامة الرحّال الرقمي','What this residency is']],
+ ['needs',['الشروط التمانية','The eight conditions']],
+ ['income',['الدخل المطلوب','The income you need']],
+ ['egypt',['لو شغلك في مصر','If your business is in Egypt']],
+ ['tax',['الضرايب بصراحة','Tax, plainly']],
+ ['steps',['خطوات التقديم','The process']],
+ ['after',['بعد الموافقة','After approval']],
+ ['fail',['ليه الملفات بتترفض','Why files get refused']],
+ ['faq',['أسئلة بتتكرر','Common questions']]
+];
+
+const reqs=[
+ [['شغل عن بُعد برّه إسبانيا','Remote work outside Spain'],['شغلك أو عملاءك برّه إسبانيا. لو فريلانسر أو صاحب بيزنس، مسموح بعملاء إسبان لحد 20% من شغلك.','Your work or clients are outside Spain. Freelancers and owners may earn up to 20% from Spanish clients.']],
+ [['بيزنس ليه تاريخ','An established business'],['الشركة شغالة من سنة على الأقل، وعلاقتك بيها أو بعملاءك من 3 شهور على الأقل.','The company has traded for at least a year, and your relationship with it or your clients is at least three months old.']],
+ [['مؤهل أو خبرة','Degree or experience'],['شهادة جامعية، أو 3 سنين خبرة في مجالك تقدر تثبتها.','A university degree, or three years of provable experience in your field.']],
+ [['دخل ثابت','Regular income'],['دخل شهري موثّق فوق الحد الأدنى. الأرقام في القسم الجاي.','Documented monthly income above the threshold. Figures are in the next section.']],
+ [['تأمين صحي خاص','Private health insurance'],['تغطية كاملة في إسبانيا من غير نسبة تحمّل، من شركة معتمدة هناك.','Full cover in Spain with no co-payments, from an insurer authorised there.']],
+ [['صحيفة جنائية نضيفة','Clean criminal record'],['شهادة من البلاد اللي عشت فيها، موثّقة ومترجمة ترجمة معتمدة.','Certificates from the countries you have lived in, legalised and officially translated.']],
+ [['جواز سفر ساري','A valid passport'],['صلاحية كافية وصفحات فاضية. جدّده قبل ما تبدأ.','Enough validity and blank pages. Renew it before you start.']],
+ [['وضع قانوني وقت التقديم','Legal status when you file'],['يا إما من القنصلية في مصر، أو من جوه إسبانيا وإنت موجود بشكل قانوني.','You file at the consulate in Egypt, or inside Spain while you are there legally.']]
+];
+
+const income=[
+ [['المتقدم لوحده','Main applicant'],'2,849'],
+ [['إنت وزوجتك / زوجك','You and your spouse'],'3,917'],
+ [['أسرة من 3','Family of three'],'4,273'],
+ [['أسرة من 4','Family of four'],'4,629'],
+ [['أسرة من 5','Family of five'],'4,985']
+];
+
+const egypt=[
+ [['توثيق الورق المصري','Legalising Egyptian papers'],['مصر مش ضمن اتفاقية الأبوستيل، فالورق بيتوثّق من الخارجية المصرية وبعدين السفارة الإسبانية، وبعدها الترجمة. الترتيب الغلط بيضيّع أسابيع.','Egypt is not part of the Apostille Convention, so papers go through the Egyptian Foreign Ministry, then the Spanish embassy, then translation. The wrong order costs weeks.']],
+ [['دخل يتفهم من أول نظرة','Income an officer can follow'],['العقود والفواتير وكشف الحساب لازم يحكوا نفس القصة، والدخل يبان منتظم ومصدره واضح.','Contracts, invoices and bank statements must tell the same story, showing regular income from a clear source.']],
+ [['شكل الشركة','How your company is set up'],['شركة في مصر أو الخليج أو منطقة حرة: بنراجع دورك فيها قبل ما تصرف أي مصاريف.','Company in Egypt, the Gulf or a free zone: your role in it gets reviewed before you spend anything.']],
+ [['ملف العيلة','The family file'],['قسايم الجواز وشهادات الميلاد بتتوثّق بنفس الطريقة، ونخطط لها كمشروع واحد.','Marriage and birth certificates are legalised the same way and planned as one project.']]
+];
+
+const steps=[
+ [['تقييم سريع للحالة','Quick case check'],['بتأكد إن الشروط موجودة قبل ما أقبل الملف. لو المسار ده مش مناسب ليك، هقولك.','I check that you meet the conditions before taking your file. If this route does not fit you, I will say so.']],
+ [['خطة قبل الورق','Plan before paper'],['بنحدد هتقدّم منين، ومين من العيلة معاك، وترتيب كل مستند.','We decide where you file, who applies with you and the order of every document.']],
+ [['تجهيز وتوثيق وترجمة','Prepare, legalise, translate'],['قايمة مستندات مخصوصة ليك، والمحامين الشركاء بيجهّزوا الملف ويراجعوه. الترجمة برسوم منفصلة.','A document list made for you, and our partner lawyers prepare and review the file. Translation is charged separately.']],
+ [['التقديم','Filing'],['من القنصلية أو من جوه إسبانيا. المهلة الرسمية للرد من جوه إسبانيا حوالي 20 يوم عمل، واحسب وقت أطول للتجهيز.','At the consulate or inside Spain. The official decision window inside Spain is about 20 working days; allow more time for preparation.']],
+ [['البطاقة وبعدها التجديد','Card, then renewal'],['بصمات وبطاقة إقامة TIE. التقديم من جوه إسبانيا بيدّي 3 سنين، وبعد 5 سنين متصلة تقدر تطلب الإقامة الدائمة.','Fingerprints and your TIE card. Filing inside Spain gives three years, and after five continuous years you can apply for permanent residency.']]
+];
+
+const after=[
+ [['العنوان والبطاقة','Address and card'],['تسجيل العنوان Empadronamiento وميعاد بصمات TIE.','Empadronamiento registration and your TIE fingerprint appointment.']],
+ [['البنك والسكن','Bank and home'],['حساب بنكي إسباني وعقد إيجار طويل، ودول محتاجين ورق مجهّز بدري.','A Spanish bank account and a long-term lease, both of which need papers ready early.']],
+ [['الضرايب والتأمينات','Tax and social security'],['محاسب هناك من أول يوم، وتسجيل في التأمينات حسب وضعك.','An accountant from day one, and social security registration to match your status.']],
+ [['المدارس والحياة','School and daily life'],['تسجيل الأولاد بعد العنوان، والهوية الرقمية Cl@ve لمعاملاتك.','School places once your address is registered, and a Cl@ve digital ID for official matters.']]
+];
+
+const fails=[
+ [['دخل مش متتبّع','Untraceable income'],['كاش أو تحويلات مش متطابقة مع ورق الشركة.','Cash, or transfers that do not match company records.']],
+ [['علاقة شغل جديدة','A work relationship that is too new'],['عقد متعمل قبل التقديم بأسابيع بيبان إنه متعمل عشان الفيزا.','A contract signed weeks before filing looks made for the visa.']],
+ [['توثيق بترتيب غلط','Legalisation in the wrong order'],['بيتصلّح، بس بياخد وقت وفلوس.','It can be fixed, at a cost in time and money.']],
+ [['تأمين ضعيف','Weak insurance'],['وثيقة فيها نسبة تحمّل أو فترة انتظار.','A policy with co-payments or waiting periods.']],
+ [['تقديم من غير خطة','Filing without a plan'],['الرفض بيفضل في تاريخك وبيصعّب المحاولة اللي بعدها.','A refusal stays on record and makes the next attempt harder.']]
+];
+
+const faq=[
+ [['أقدر آخد زوجتي وأولادي معايا؟','Can my spouse and children come?'],['أيوه، بيقدّموا معاك، وكل فرد بيزوّد الدخل المطلوب.','Yes. They apply with you, and each person raises the income you need to show.']],
+ [['لازم أقفل شركتي في مصر؟','Must I close my business in Egypt?'],['لأ. الإقامة مبنية على إن دخلك جاي من برّه إسبانيا.','No. The residency is built on income earned outside Spain.']],
+ [['أقدر أشتغل مع عملاء إسبان؟','Can I take Spanish clients?'],['للفريلانسر وصاحب البيزنس أيوه، بحد أقصى 20% من الشغل.','Freelancers and owners can, up to 20% of their activity.']],
+ [['أقدر أقدّم وأنا في إسبانيا؟','Can I apply from inside Spain?'],['أيوه لو دخولك ووجودك قانوني وقت التقديم.','Yes, if your entry and stay are legal when you file.']],
+ [['بتوصل للجنسية؟','Does it lead to citizenship?'],['للمصريين الجنسية عادةً بعد 10 سنين إقامة قانونية وبشروط. مش حاجة تلقائية.','For Egyptians, citizenship generally needs ten years of legal residence plus other conditions. It is not automatic.']],
+ [['Mundo Gate بتضمن الموافقة؟','Do you guarantee approval?'],['لأ. القرار للسلطات الإسبانية. أنا بضمن لك الوضوح: إيه المطلوب وإيه اللي ممكن يوقف الملف.','No. The decision belongs to the Spanish authorities. What I offer is clarity on what is needed and what could stop your file.']]
+];
+
+const accent=s=>{const w=s.split(' ');const k=w.length>4?3:2;return w.slice(0,-k).join(' ')+` <span>${w.slice(-k).join(' ')}</span>`};
+const head=(id,eye,title)=>`<section id="${id}"><div class="wrap"><div class="eyebrow">${t(eye)}</div><h2>${accent(t(title))}</h2>`;
+const end='</div></section>';
+const list=a=>`<ul class="list">${a.map(([h,p])=>`<li><b>${t(h)}</b> ${t(p)}</li>`).join('')}</ul>`;
+
+const nav=[
+ ['needs',['أقدر أقدّم؟','Can I apply?']],
+ ['income',['محتاج كام؟','How much?']],
+ ['steps',['بنشتغل إزاي','How we work']],
+ ['risk',['إيه ممكن يوقفها','What can go wrong']],
+ ['faq',['أسئلة','Questions']]
+];
+const jobs=[['صاحب شركة','Business owner'],['فريلانسر','Freelancer'],['موظف عن بُعد','Remote employee']];
+const jobNote=[
+ ['محتاج شركة شغالة من سنة على الأقل، ودخل أغلبه من برّه إسبانيا.','Your company should have traded for at least a year, with income mostly from outside Spain.'],
+ ['محتاج علاقة شغل من 3 شهور على الأقل، وعملاء إسبان بحد أقصى 20%.','You need client relationships at least three months old, with no more than 20% from Spanish clients.'],
+ ['محتاج عقد من 3 شهور على الأقل، وموافقة مكتوبة إنك تشتغل من إسبانيا.','You need a contract at least three months old and written approval to work from Spain.']
+];
+let job=0,people=1;
+
+const plane='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.500 1v-1.500L13 19v-5.500z"/></svg>';
+
+const groups=[
+ [['شغلك ودخلك','Work and income'],[0,1,3]],
+ [['أوراقك','Your papers'],[2,5,6]],
+ [['تأمينك ووضعك','Cover and status'],[4,7]]
+];
+const have=new Set();
+const readiness=()=>`<div class="ready">
+ <div class="meter"><p aria-live="polite"><b class="num" id="count"></b> <span>${t(['من 8 عندك','of 8 ready'])}</span></p><div class="track"><div class="flown"></div>${plane}</div></div>
+ ${groups.map(([g,ids])=>`<fieldset><legend>${t(g)}</legend>${ids.map(i=>`<label class="ck"><input type="checkbox" data-r="${i}"${have.has(i)?' checked':''}><span><strong>${t(reqs[i][0])}</strong><small>${t(reqs[i][1])}</small></span></label>`).join('')}</fieldset>`).join('')}
+ <a class="go" id="sendreq" target="_blank" rel="noopener">${t(['ابعتلي الناقص على واتساب','Send me what is missing on WhatsApp'])}</a>
+</div>`;
+function readyState(){
+ const n=have.size;
+ document.getElementById('count').textContent=n;
+ document.querySelector('.ready').style.setProperty('--p',n/8);
+ const miss=reqs.filter((r,i)=>!have.has(i)).map(r=>'- '+t(r[0])).join('\n');
+ const m=t(['أهلًا أيمون، راجعت الشروط وعندي','Hi Aymoon, I went through the conditions and I have'])+` ${n}/8.`+(miss?'\n'+t(['الناقص:','Missing:'])+'\n'+miss:'');
+ document.getElementById('sendreq').href=`https://wa.me/${WA}?text=${encodeURIComponent(m)}`;
+}
+document.getElementById('page').addEventListener('change',e=>{const i=e.target.dataset.r;if(i===undefined)return;e.target.checked?have.add(+i):have.delete(+i);readyState()});
+
+function page(){
+return `
+<div class="hero" id="top"><div class="hwrap">
+ <div>
+  <div class="eyebrow">${t(['إقامة الرحّال الرقمي في إسبانيا','Spain Digital Nomad Residency'])}</div>
+  <h1>${t(['خلّي بيزنسك في مصر.','Keep your business in Egypt.'])} <span>${t(['وافتح لعيلتك باب في إسبانيا.','Open a gate to Spain for your family.'])}</span></h1>
+  <p class="lead">${t(['دليل كامل وصريح عن إقامة الرحّال الرقمي في إسبانيا لأصحاب البيزنس المصريين: شروطها إيه، ومحتاج دخل كام فعلًا عشان تتأهل، وليه بعض الملفات بتتعطّل، وأول شهورك هناك هتمشي إزاي.','A complete, straight-talking guide to Spain’s digital nomad residency for Egyptian business owners: the conditions, the income you really need to qualify, why some files stall, and how your first months there will go.'])}</p>
+  <div class="stats">
+   <div><b class="num">€2,849</b><p>${t(['أقل دخل شهري تقريبي للمتقدم الأساسي','Approximate minimum monthly income, main applicant'])}</p></div>
+   <div><b>${t(['3 سنين','3 yrs'])}</b><p>${t(['أول تصريح لما تقدّم من جوه إسبانيا','Initial permit when filed from inside Spain'])}</p></div>
+   <div><b>${t(['5 سنين','5 yrs'])}</b><p>${t(['إقامة متصلة قبل طلب الإقامة الدائمة','Continuous residency to permanent status'])}</p></div>
+  </div>
+  <a class="go" href="#check">${t(['شوف محتاج كام','See what you need'])}</a>
+ </div>
+ 
+</div></div>
+
+<div class="wrap trust">
+ <h2>${t(['قبل ما تدفع أو تجهّز ورقة، اعرف الصورة كاملة.','Before you pay or prepare a single paper, see the whole picture.'])}</h2>
+ <ul>
+  <li>${t(['محامين شركاء بخبرة أكتر من 20 سنة بيجهّزوا ملفك.','Partner lawyers with over 20 years of experience prepare your file.'])}</li>
+  <li>${t(['لو المسار مش مناسب ليك، هتسمعها بصراحة من الأول.','If this route does not fit you, you will hear it plainly at the start.'])}</li>
+  <li>${t(['مش محتاجين كشف حساب ولا صورة جواز في أول رسالة.','No bank statements or passport copies in your first message.'])}</li>
+  <li>${t(['ومفيش وعود بالموافقة، لأن القرار للسلطات الإسبانية.','And no promises of approval, because the decision belongs to the Spanish authorities.'])}</li>
+ </ul>
+</div>
+<div class="wrap" id="check"><div class="check">
+ <div class="eyebrow">${t(['قيّم حالتك','Check your case'])}</div>
+ <h3>${t(['اختار وضعك، وشوف الدخل المطلوب.','Choose your situation and see the income required.'])}</h3>
+ <div class="q">${t(['طبيعة شغلك','Your work'])}</div>
+ <div class="chips" id="jobs">${jobs.map((j,i)=>`<button type="button" data-i="${i}">${t(j)}</button>`).join('')}</div>
+ <div class="q">${t(['كام واحد هيقدّم؟','How many people will apply?'])}</div>
+ <div class="chips" id="people">${income.map((x,i)=>`<button type="button" data-i="${i+1}" class="num">${i+1}</button>`).join('')}</div>
+ <div class="result" aria-live="polite"><small>${t(['أقل دخل شهري تقريبي','Approximate minimum monthly income'])}</small><b class="num" id="amount"></b><p id="jobnote"></p></div>
+ <a class="go" id="send" target="_blank" rel="noopener">${t(['ابعت حالتك على واتساب','Send your case on WhatsApp'])}</a>
+</div>
+<nav class="jump">${nav.map(([i,x])=>`<a href="#${i}">${t(x)}</a>`).join('')}</nav></div>
+
+${head('needs',['أقدر أقدّم؟','Can I apply?'],['عندك إيه من الـ8 شروط؟','How many of the eight do you have?'])}
+<div class="body"><p>${t(['الإقامة دي بتخليك تعيش في إسبانيا وإنت مكمّل شغلك من برّه، من غير صاحب عمل إسباني ولا شركة هناك ولا رأس مال متجمّد.','This residency lets you live in Spain while your work stays abroad, with no Spanish employer, no company there and no frozen capital.'])}</p></div>
+${readiness()}${end}
+
+${head('income',['محتاج كام؟','How much?'],['الدخل الشهري حسب عدد الأسرة.','Monthly income by family size.'])}
+<div class="rows">${income.map(([h,v])=>`<div class="row"><strong>${t(h)}</strong><span class="num">€${v}</span></div>`).join('')}</div>
+<p class="note">${t(['أرقام تقريبية على أساس الحد الأدنى للأجور في إسبانيا لسنة 2026، وبتتغير كل سنة. الأفضل إن ملفك يبقى أعلى من الحد بمسافة مريحة.','Approximate, based on Spain’s 2026 minimum wage, and revised yearly. A file is stronger when it clears the minimum comfortably.'])}</p>${end}
+
+${head('steps',['بنشتغل إزاي','How we work'],['رحلتك من القاهرة لإسبانيا.','Your route from Cairo to Spain.'])}
+<div class="body"><p>${t(['أنا محمد أيمن، اللي بتشوفه في فيديوهات Aymoon.travels، وأنا اللي بتتواصل معاه. وملفك بيجهّزه محامين شركاء بتعاون معاهم، خبرتهم أكتر من 20 سنة.','I am Mohamed Ayman, the person you see on Aymoon.travels, and I am your point of contact. Your file is prepared by the partner lawyers I work with, who bring over 20 years of experience.'])}</p></div>
+<div class="path">
+ <div class="city">${t(['القاهرة','Cairo'])}</div>
+ <ol>${steps.map(([h,p])=>`<li><h3>${t(h)}</h3><p>${t(p)}</p></li>`).join('')}</ol>
+ <div class="city end">${plane}${t(['إسبانيا','Spain'])}</div>
+</div>
+<h3 class="sub-h">${t(['وبعد الموافقة','And after approval'])}</h3>${list(after)}${end}
+
+<div class="quote"><div class="wrap"><div>
+<p>${t(['«من أول مرة هقولك بوضوح: حالتك تنفع ولا لأ، ومحتاجة إيه، وإيه اللي ممكن يوقفها.»','“From the start I will tell you plainly whether your case works, what it needs and what could stop it.”'])}</p>
+<small>${t(['محمد أيمن، مؤسس Mundo Gate','Mohamed Ayman, founder of Mundo Gate'])}</small></div></div></div>
+
+${head('risk',['إيه ممكن يوقفها','What can go wrong'],['خمس أسباب بتوقّع الملف.','Five things that sink a file.'])}${list(fails)}
+<h3 class="sub-h">${t(['لو شغلك في مصر','If your business is in Egypt'])}</h3>${list(egypt)}
+<h3 class="sub-h">${t(['والضرايب','And tax'])}</h3>
+<div class="body">
+<p>${t(['لو قعدت في إسبانيا أكتر من 183 يوم في السنة بتبقى غالبًا مقيم ضريبي، والضريبة تصاعدية على دخلك من كل العالم.','Spend more than 183 days a year in Spain and you will normally be tax resident, taxed progressively on worldwide income.'])}</p>
+<p>${t(['نظام Beckham Law المخفّض مش متاح لكل الحالات، وخصوصًا الفريلانسرز. راجع رقمك مع محاسب إسباني مرخّص قبل ما تقرر.','The reduced Beckham Law regime is not open to every case, particularly freelancers. Have a licensed Spanish accountant check your figure before you decide.'])}</p>
+</div>${end}
+
+${head('faq',['أسئلة','Questions'],['إجابات من غير لف.','Straight answers.'])}${faq.map(([q,a])=>`<details><summary>${t(q)}</summary><p>${t(a)}</p></details>`).join('')}${end}
+
+<div class="cta" id="start"><div class="wrap">
+<div class="eyebrow">${t(['الخطوة الأولى','First step'])}</div>
+<p class="lead">${t(['لو بيزنسك في مصر ومستقبل عيلتك في إسبانيا، تعالى نبص على حالتك صح.','Business in Egypt, a family future in Spain: let’s look at your case properly.'])}</p>
+<a class="go" href="#check">${t(['قيّم حالتك','Check your case'])}</a>
+<p class="sub">${t(['بسرية · تواصل شخصي · صراحة في اللي ينفع','Confidential · Personal · Honest about what fits'])}</p>
+</div></div>`;
+}
+
+function update(){
+ readyState();
+ document.querySelectorAll('#jobs button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===job));
+ document.querySelectorAll('#people button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===people));
+ const v=income[people-1][1];
+ document.getElementById('amount').textContent='€'+v;
+ document.getElementById('jobnote').textContent=t(jobNote[job]);
+ const m=t(['أهلًا أيمون، عايز أعرف عن إقامة الرحّال الرقمي.','Hi Aymoon, I am interested in the digital nomad residency.'])+`\n${t(jobs[job])} | ${t(['عدد المتقدمين','Applicants'])}: ${people}`;
+ document.getElementById('send').href=`https://wa.me/${WA}?text=${encodeURIComponent(m)}`;
+}
+
+function render(){
+ const d=document.documentElement;
+ d.lang=L?'en':'ar'; d.dir=L?'ltr':'rtl';
+ document.title=t(['Mundo Gate | إقامة الرحّال الرقمي في إسبانيا','Mundo Gate | Spain Digital Nomad Residency']);
+ document.getElementById('lang').textContent=L?'العربية':'English';
+ document.getElementById('navcta').textContent=t(['قيّم حالتك','Check your case']);
+ document.getElementById('page').innerHTML=page();
+ document.getElementById('navcta').href='#check';
+ document.getElementById('jobs').onclick=e=>{if(e.target.dataset.i){job=+e.target.dataset.i;update()}};
+ document.getElementById('people').onclick=e=>{if(e.target.dataset.i){people=+e.target.dataset.i;update()}};
+ update();
+ document.getElementById('foot').innerHTML=`<div class="wrap"><nav>${nav.map(([i,x])=>`<a href="#${i}">${t(x)}</a>`).join('')}<a href="https://wa.me/${WA}">WhatsApp</a></nav>
+ <p>${t(['Mundo Gate بتقدّم استشارات ومساعدة في تجهيز الملفات. لا نمثّل السفارات أو القنصليات، ولا نضمن إصدار التأشيرة أو موعد أو نتيجة معينة. المعلومات هنا للإرشاد ومش بديل عن استشارة قانونية أو ضريبية.','Mundo Gate provides advice and file preparation. We do not represent embassies or consulates and do not guarantee a visa, an appointment or any outcome. This information is guidance, not legal or tax advice.'])}</p>
+ <p><a href="mailto:mundogate@gmail.com">mundogate@gmail.com</a> · <span class="num">+20 104 314 8481</span></p>
+ <p>© 2026 Mundo Gate · ${t(['بوابتك للعالم','Your gate to the world'])}</p></div>`;
+}
+if(new URLSearchParams(location.search).get('lang')==='en')L=1;
+document.getElementById('lang').onclick=()=>{L^=1;render()};
+render();
+const hd=document.querySelector('header'),bar=document.querySelector('.bar'),dock=document.querySelector('.dock'),hnav=document.querySelector('.hnav');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+function onScroll(){
+ const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+ if(y>140)hd.classList.add('small');else if(y<10)hd.classList.remove('small');
+ bar.style.transform=`scaleX(${h>0?Math.min(1,y/h):0})`;
+ const inView=id=>{const r=document.getElementById(id).getBoundingClientRect();return r.top<innerHeight&&r.bottom>0};
+ dock.classList.toggle('show',y>400&&!inView('check')&&!inView('start'));
+ let on='';nav.forEach(([i])=>{if(document.getElementById(i).getBoundingClientRect().top<200)on=i});
+ hnav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.hash==='#'+on));
+}
+function enhance(){
+ hnav.innerHTML=nav.map(([i,x])=>`<a href="#${i}">${t(x)}</a>`).join('');
+ dock.innerHTML=`<a class="go" href="#check">${t(['قيّم حالتك','Check your case'])}</a>`;
+ if(!still)document.querySelectorAll('section h2,.ck,.row,.path li,.list li,details,.quote .wrap>div').forEach(el=>{el.classList.add('rv');seen.observe(el)});
+ document.querySelectorAll('.chips button').forEach(b=>b.addEventListener('click',()=>{const a=document.getElementById('amount');a.classList.remove('pop');void a.offsetWidth;a.classList.add('pop')}));
+ onScroll();
+}
+addEventListener('scroll',onScroll,{passive:true});
+document.getElementById('lang').addEventListener('click',enhance);
+enhance();
+</script>
+</body>
+</html>
